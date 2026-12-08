@@ -1,0 +1,35 @@
+
+v5 additions (December 2026):
+dl.py also needs P_DEMO, P_BIOPRO, P_CBC, P_BMX, P_SMQ (2017-March 2020) and DEMO_L, BIOPRO_L, CBC_L, BMX_L, SMQ_L (August 2021-August 2023) in data/.
+v5_core.py   cohort for all cycles incl. 2017-2020 and 2021-2023, BloodAge-EN from the frozen model file
+v5_third.py  out-of-sample check of the NCHS cobas 6000 -> cobas 8000 bridging equations (results/v5_t_third_*.csv)
+v5_trend.py  trend-adjusted (segmented) steps and decomposition with intervals (results/v5_t_trend_steps.csv)
+v5_allowable.py  analytical bias that shifts BloodAge-EN by one year vs desirable bias (results/v5_t_allowable_bias.csv)
+v5_mi.py     multiple imputation of missing analytes, model refitted per imputation (results/v5_t_mi*.csv)
+v5_figs.py   Figures 1, 3 and 4
+
+v6 additions (December 2026):
+v6_placebo.py  comparison boundaries: the segmented estimator of v5_trend.py applied at the other boundaries of the Beckman period, which include smaller
+               documented changes (chemistry 2007-08..2015-16; CBC 2005-06..2011-12) (results/v6_t_comparison_boundaries.csv, v6_t_adjacent_steps.csv)
+v6_women.py    calibration by sex: O/E of the age-and-sex model and BloodAge-EN, their ratio, after correction, by age band, and
+               recalibration-in-the-large estimated in 2011-2014 (results/v6_t_women_calibration.csv, v6_t_women_recal.csv)
+Run order: dl.py (in data/), build_v4.py, models_v4.py, eval_v4.py, harm_v4.py, then the v5_*.py and v6_*.py scripts.
+
+v7 additions (December 2026, after final review):
+v7_fixes.py    joint segmented model with both level shifts (results/v7_t_joint_model.csv); 2021 upgrade as change in BloodAge-EN minus
+               age at 20-79 years (v7_t_third_gap.csv); O/E at a common 2-year horizon and chemistry-only correction (v7_t_oe_2y.csv,
+               v7_t_uno2y_gap.csv); one-year bias in the adverse direction for log-transformed analytes (v7_t_allowable_fixed.csv)
+v6_women.py    now uses 1,000 shared resamples per subgroup and adds participants coded 80 years or older
+The comparison boundaries of v6_placebo.py lie within the Beckman period and include smaller documented changes.
+
+v8 additions (December 2026):
+v8_extra.py    PhenoAge one-year bias (results/v8_t_phenoage_bias.csv); BloodAge-EN refitted in 2003-2010 only
+               (v8_t_derivation_sensitivity.csv); joint model with a bootstrap of primary sampling units (v8_t_joint_psu_bootstrap.csv)
+results/principles.csv   measurement principles from the NCHS documentation; results/eubivas_bv.csv   published biological variation estimates
+
+v9/v10 additions (December 2026):
+v9_fixes.py        one seeded bootstrap (1,000 resamples) for all O/E values of Table 3; correction of the nine non-bridged chemistry
+                   analytes with the NCHS mean split-sample differences (results/v9_t_table3.csv)
+v9_assoc_check.py  independent re-computation in Python of the association analyses of assoc_v4.R (results/v9_t_assoc_check.csv)
+v11_ph_check.py  re-computation in Python of the period-specific hazard ratios and Schoenfeld tests (results/v11_t_ph_check.csv)
+v8_extra.py        percentages now relative to the 2005-2010 median, as in Table 4
