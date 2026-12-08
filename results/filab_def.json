@@ -1,0 +1,178 @@
+{
+ "items": [
+  "LBXSAL",
+  "LBXSAPSI",
+  "LBXSATSI",
+  "LBXSASSI",
+  "LBXSBU",
+  "LBXSCA",
+  "LBXSCLSI",
+  "LBXSCH",
+  "LBXSGL",
+  "LBXSLDSI",
+  "LBXSPH",
+  "LBXSKSI",
+  "LBXSNASI",
+  "LBXSTP",
+  "LBXSTB",
+  "LBXSC3SI",
+  "LBXSTR",
+  "LBXWBCSI",
+  "LBXPLTSI",
+  "LBXMCVSI",
+  "LBXLYPCT",
+  "LBXRDW",
+  "SBP",
+  "DBP",
+  "pulse",
+  "LBXSCR",
+  "LBXSUA",
+  "LBXSGTSI",
+  "LBXHGB"
+ ],
+ "n_items": 29,
+ "RI": {
+  "LBXSAL": [
+   3.5,
+   5.0
+  ],
+  "LBXSAPSI": [
+   40,
+   129
+  ],
+  "LBXSATSI": [
+   7,
+   55
+  ],
+  "LBXSASSI": [
+   10,
+   40
+  ],
+  "LBXSBU": [
+   7,
+   25
+  ],
+  "LBXSCA": [
+   8.5,
+   10.5
+  ],
+  "LBXSCLSI": [
+   96,
+   106
+  ],
+  "LBXSCH": [
+   null,
+   240
+  ],
+  "LBXSGL": [
+   70,
+   140
+  ],
+  "LBXSLDSI": [
+   100,
+   250
+  ],
+  "LBXSPH": [
+   2.5,
+   4.5
+  ],
+  "LBXSKSI": [
+   3.5,
+   5.1
+  ],
+  "LBXSNASI": [
+   135,
+   145
+  ],
+  "LBXSTP": [
+   6.0,
+   8.3
+  ],
+  "LBXSTB": [
+   null,
+   1.2
+  ],
+  "LBXSC3SI": [
+   22,
+   29
+  ],
+  "LBXSTR": [
+   null,
+   200
+  ],
+  "LBXWBCSI": [
+   4.0,
+   11.0
+  ],
+  "LBXPLTSI": [
+   150,
+   450
+  ],
+  "LBXMCVSI": [
+   80,
+   100
+  ],
+  "LBXLYPCT": [
+   20,
+   40
+  ],
+  "LBXRDW": [
+   null,
+   14.5
+  ],
+  "SBP": [
+   90,
+   140
+  ],
+  "DBP": [
+   60,
+   90
+  ],
+  "pulse": [
+   60,
+   100
+  ]
+ },
+ "RIsex": {
+  "LBXSCR": [
+   [
+    0.74,
+    1.35
+   ],
+   [
+    0.59,
+    1.04
+   ]
+  ],
+  "LBXSUA": [
+   [
+    3.4,
+    7.0
+   ],
+   [
+    2.4,
+    6.0
+   ]
+  ],
+  "LBXSGTSI": [
+   [
+    8,
+    61
+   ],
+   [
+    5,
+    36
+   ]
+  ],
+  "LBXHGB": [
+   [
+    13.5,
+    17.5
+   ],
+   [
+    12.0,
+    15.5
+   ]
+  ]
+ }
+}

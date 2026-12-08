@@ -1,0 +1,67 @@
+{
+ "flow": {
+  "A": {
+   "eligible": 4184,
+   "blood_ge30": 3875,
+   "analysed": 3875,
+   "deaths": 1299
+  },
+  "B": {
+   "eligible": 4726,
+   "blood_ge30": 4414,
+   "analysed": 4414,
+   "deaths": 1261
+  },
+  "C": {
+   "eligible": 4513,
+   "blood_ge30": 4244,
+   "analysed": 4244,
+   "deaths": 1180
+  },
+  "D": {
+   "eligible": 4446,
+   "blood_ge30": 4143,
+   "analysed": 4143,
+   "deaths": 870
+  },
+  "E": {
+   "eligible": 5644,
+   "blood_ge30": 5243,
+   "analysed": 5243,
+   "deaths": 943
+  },
+  "F": {
+   "eligible": 5977,
+   "blood_ge30": 5588,
+   "analysed": 5588,
+   "deaths": 732
+  },
+  "G": {
+   "eligible": 5251,
+   "blood_ge30": 4824,
+   "analysed": 4824,
+   "deaths": 503
+  },
+  "H": {
+   "eligible": 5513,
+   "blood_ge30": 5255,
+   "analysed": 5255,
+   "deaths": 406
+  },
+  "I": {
+   "eligible": 5389,
+   "blood_ge30": 5051,
+   "analysed": 5051,
+   "deaths": 223
+  },
+  "J": {
+   "eligible": 5176,
+   "blood_ge30": 4834,
+   "analysed": 4834,
+   "deaths": 112
+  }
+ },
+ "gb_rounds_final": 366,
+ "en_alpha": 0.0022862647160921262,
+ "n_nonzero_en": 33
+}
