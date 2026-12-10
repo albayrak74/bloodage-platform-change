@@ -33,3 +33,14 @@ v9_fixes.py        one seeded bootstrap (1,000 resamples) for all O/E values of 
 v9_assoc_check.py  independent re-computation in Python of the association analyses of assoc_v4.R (results/v9_t_assoc_check.csv)
 v11_ph_check.py  re-computation in Python of the period-specific hazard ratios and Schoenfeld tests (results/v11_t_ph_check.csv)
 v8_extra.py        percentages now relative to the 2005-2010 median, as in Table 4
+
+v13 additions (December 2026, Clinica Chimica Acta version):
+v13_measures.py  the natural-experiment estimators applied to PhenoAge (C-reactive protein held at the 1999-2010 median), KDM biological age
+                 (eight PhenoAge analytes, log-transformed skewed analytes) and homeostatic dysregulation (log Mahalanobis distance, 36 analytes),
+                 with chemistry/CBC decomposition, comparison boundaries, joint model, bridging corrections, 2021 forward-equation prediction and
+                 design-based intervals (500 resamples of primary sampling units within strata and cycle); participants aged 20-79 years
+                 (results/v13_t_measures.csv, v13_cycle_means_*.csv, v13_t_kdm_bias.csv). Run: python v13_measures.py 500
+v13_oe_psu.py    design-based intervals for the 2-year O/E of BloodAge-EN in 2015-16 and 2017-18, as measured and after corrections (results/v13_t_oe_psu.csv)
+v13_helpers.py   NCHS 2017 bridging equations and published mean differences
+v13_fig5.py      Figure 5 (plotting code; reads results/v13_t_measures.csv)
+build_v4.py no longer imports pyreadstat (unused).
