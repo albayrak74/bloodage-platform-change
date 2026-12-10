@@ -1,5 +1,5 @@
 # G5 v4 data build: NHANES 1999-2018 (10 cycles), 2019 public-use linked mortality, + comorbidity, medication, function, BP, cognition
-import pandas as pd, numpy as np, os, json, pyreadstat
+import pandas as pd, numpy as np, os, json
 r = lambda f: pd.read_sas('data/' + f + '.xpt', format='xport') if os.path.exists('data/' + f + '.xpt') else None
 YR = {'A':'1999_2000','B':'2001_2002','C':'2003_2004','D':'2005_2006','E':'2007_2008','F':'2009_2010','G':'2011_2012','H':'2013_2014','I':'2015_2016','J':'2017_2018'}
 def nm(base, k):

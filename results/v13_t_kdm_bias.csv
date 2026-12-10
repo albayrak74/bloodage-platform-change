@@ -1,0 +1,9 @@
+marker,name,kdm_pct,direction
+LBXSAL,Albumin,3.2115572671743093,older if lower
+LBXSCR,Creatinine,10.904891475611468,older if higher
+LBXSGL,Glucose,9.01860148813103,older if higher
+LBXLYPCT,Lymphocytes %,19.012048457690877,older if lower
+LBXMCVSI,MCV,2.9976993999668786,older if higher
+LBXRDW,RDW,5.07799131788036,older if higher
+LBXSAPSI,Alkaline phosphatase,26.58749343605575,older if higher
+LBXWBCSI,White cell count,89.92789067574452,older if lower
