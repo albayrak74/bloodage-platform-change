@@ -1,0 +1,395 @@
+part,quantity,measure,value,lo,hi,note
+B1,"mean shift, years",EN,2.697044984210545,2.6721971601812022,2.718463984672731,"2015-16 participants, DxC to cobas; 12 equations"
+B1,">5 y older, before %",EN,24.974468547228852,23.504179159308993,26.884227496830164,"2015-16 participants, DxC to cobas; 12 equations"
+B1,">5 y older, after %",EN,42.86054390235096,40.712415288235945,45.179736224556784,"2015-16 participants, DxC to cobas; 12 equations"
+B1,>5 y: newly labelled %,EN,17.886075355122113,15.769110724565056,19.689329233544125,"2015-16 participants, DxC to cobas; 12 equations"
+B1,>5 y: label lost %,EN,0.0,0.0,0.0,"2015-16 participants, DxC to cobas; 12 equations"
+B1,"positive residual, before %",EN,43.57560322695522,41.60552570424102,45.77933674175435,"2015-16 participants, DxC to cobas; 12 equations"
+B1,"positive residual, after %",EN,63.80917962124148,61.80594708662074,65.84797482973339,"2015-16 participants, DxC to cobas; 12 equations"
+B1,positive residual: label changes %,EN,20.233576394286267,17.974856694434525,22.21503804947987,"2015-16 participants, DxC to cobas; 12 equations"
+B1,"mean shift, years",PA,1.0914115900634613,1.0818736021888737,1.0998104435843157,"2015-16 participants, DxC to cobas; 12 equations"
+B1,">5 y older, before %",PA,33.75289153894724,30.92421488951068,37.42255693055746,"2015-16 participants, DxC to cobas; 12 equations"
+B1,">5 y older, after %",PA,40.69192537381379,37.70355885135578,44.467903238925096,"2015-16 participants, DxC to cobas; 12 equations"
+B1,>5 y: newly labelled %,PA,6.939033834866544,6.106531987640197,7.754203675059339,"2015-16 participants, DxC to cobas; 12 equations"
+B1,>5 y: label lost %,PA,0.0,0.0,0.0,"2015-16 participants, DxC to cobas; 12 equations"
+B1,"positive residual, before %",PA,47.600315919675985,44.55072650820912,51.30058994243218,"2015-16 participants, DxC to cobas; 12 equations"
+B1,"positive residual, after %",PA,56.706625422429184,53.63704526346367,60.63417505843167,"2015-16 participants, DxC to cobas; 12 equations"
+B1,positive residual: label changes %,PA,9.106309502753202,7.70138857788502,10.559352635051953,"2015-16 participants, DxC to cobas; 12 equations"
+B1,"mean shift, years",KDM,2.162903267935999,2.1470357262290474,2.1773467355651084,"2015-16 participants, DxC to cobas; 12 equations"
+B1,">5 y older, before %",KDM,16.553457245985133,14.50197749348526,18.950760554320432,"2015-16 participants, DxC to cobas; 12 equations"
+B1,">5 y older, after %",KDM,28.91461923542861,26.388846216584703,31.8977908979179,"2015-16 participants, DxC to cobas; 12 equations"
+B1,>5 y: newly labelled %,KDM,12.361161989443476,11.280745394080572,13.426549391120366,"2015-16 participants, DxC to cobas; 12 equations"
+B1,>5 y: label lost %,KDM,0.0,0.0,0.0,"2015-16 participants, DxC to cobas; 12 equations"
+B1,"positive residual, before %",KDM,41.20354474984367,38.66407925847697,44.34901349460971,"2015-16 participants, DxC to cobas; 12 equations"
+B1,"positive residual, after %",KDM,58.97423033221411,56.088966702372225,62.28302590135033,"2015-16 participants, DxC to cobas; 12 equations"
+B1,positive residual: label changes %,KDM,17.770685582370458,16.282231064336205,19.28333280682054,"2015-16 participants, DxC to cobas; 12 equations"
+B1,"mean shift, years",EN,3.4927282904611867,3.470772107413977,3.5148027094522334,"2015-16 participants, DxC to cobas; 12 equations + published differences"
+B1,">5 y older, before %",EN,24.974468547228852,23.326102912736747,26.98921772544812,"2015-16 participants, DxC to cobas; 12 equations + published differences"
+B1,">5 y older, after %",EN,49.694579109594684,47.81379830365312,51.787416743489956,"2015-16 participants, DxC to cobas; 12 equations + published differences"
+B1,>5 y: newly labelled %,EN,24.720110562365843,23.21269944971353,26.14765370873247,"2015-16 participants, DxC to cobas; 12 equations + published differences"
+B1,>5 y: label lost %,EN,0.0,0.0,0.0,"2015-16 participants, DxC to cobas; 12 equations + published differences"
+B1,"positive residual, before %",EN,43.57560322695522,41.61895122260202,45.88762992170382,"2015-16 participants, DxC to cobas; 12 equations + published differences"
+B1,"positive residual, after %",EN,70.23723579460027,68.16011296931336,72.50429523965667,"2015-16 participants, DxC to cobas; 12 equations + published differences"
+B1,positive residual: label changes %,EN,26.661632567645032,24.2074527691664,29.159815744283055,"2015-16 participants, DxC to cobas; 12 equations + published differences"
+B1,"mean shift, years",PA,1.3829735916440624,1.3741745781718173,1.3916402234927086,"2015-16 participants, DxC to cobas; 12 equations + published differences"
+B1,">5 y older, before %",PA,33.75289153894724,30.643614948943004,37.346723370741245,"2015-16 participants, DxC to cobas; 12 equations + published differences"
+B1,">5 y older, after %",PA,42.87615533620107,39.62010373733611,46.76163608107869,"2015-16 participants, DxC to cobas; 12 equations + published differences"
+B1,>5 y: newly labelled %,PA,9.123263797253834,7.746347345726162,10.345018063190924,"2015-16 participants, DxC to cobas; 12 equations + published differences"
+B1,>5 y: label lost %,PA,0.0,0.0,0.0,"2015-16 participants, DxC to cobas; 12 equations + published differences"
+B1,"positive residual, before %",PA,47.600315919675985,44.42570117789013,51.20833327496434,"2015-16 participants, DxC to cobas; 12 equations + published differences"
+B1,"positive residual, after %",PA,58.51467843106469,55.221026376773274,62.36349274688625,"2015-16 participants, DxC to cobas; 12 equations + published differences"
+B1,positive residual: label changes %,PA,10.914362511388713,9.664697251996381,12.10323319235813,"2015-16 participants, DxC to cobas; 12 equations + published differences"
+B1,"mean shift, years",KDM,2.4375643360496713,2.4231603594339606,2.451790382307826,"2015-16 participants, DxC to cobas; 12 equations + published differences"
+B1,">5 y older, before %",KDM,16.553457245985133,14.336901088998593,18.888860054479405,"2015-16 participants, DxC to cobas; 12 equations + published differences"
+B1,">5 y older, after %",KDM,30.820040177633597,28.03779018567471,33.95356364816574,"2015-16 participants, DxC to cobas; 12 equations + published differences"
+B1,>5 y: newly labelled %,KDM,14.26658293164846,13.078777490590053,15.56584594582845,"2015-16 participants, DxC to cobas; 12 equations + published differences"
+B1,>5 y: label lost %,KDM,0.0,0.0,0.0,"2015-16 participants, DxC to cobas; 12 equations + published differences"
+B1,"positive residual, before %",KDM,41.20354474984367,38.455319550775044,44.171886940794245,"2015-16 participants, DxC to cobas; 12 equations + published differences"
+B1,"positive residual, after %",KDM,61.72376228758313,58.81519186955336,65.03959272885542,"2015-16 participants, DxC to cobas; 12 equations + published differences"
+B1,positive residual: label changes %,KDM,20.52021753773946,18.819759508010684,22.18590704952212,"2015-16 participants, DxC to cobas; 12 equations + published differences"
+B1,"mean shift, years",EN,-2.6917636195672845,-2.7151531867276306,-2.6688595281181526,"2017-18 participants, cobas to DxC; 12 equations"
+B1,">5 y older, before %",EN,59.45863096868943,55.797222346168226,62.88581031061241,"2017-18 participants, cobas to DxC; 12 equations"
+B1,">5 y older, after %",EN,39.374880160311164,35.48542368574305,43.1564278923921,"2017-18 participants, cobas to DxC; 12 equations"
+B1,>5 y: newly labelled %,EN,0.0,0.0,0.0,"2017-18 participants, cobas to DxC; 12 equations"
+B1,>5 y: label lost %,EN,20.083750808378262,18.95586841014474,21.243417569998154,"2017-18 participants, cobas to DxC; 12 equations"
+B1,"positive residual, before %",EN,78.60453650516656,75.77070285210002,81.60548267614436,"2017-18 participants, cobas to DxC; 12 equations"
+B1,"positive residual, after %",EN,59.84751046075457,56.02745761820416,63.47999080492737,"2017-18 participants, cobas to DxC; 12 equations"
+B1,positive residual: label changes %,EN,18.757026044411983,17.119849517159796,20.368540426665934,"2017-18 participants, cobas to DxC; 12 equations"
+B1,"mean shift, years",PA,-1.086545912484277,-1.0954549829046383,-1.0781174206442896,"2017-18 participants, cobas to DxC; 12 equations"
+B1,">5 y older, before %",PA,41.361895645221864,37.609824103185055,45.29094128917743,"2017-18 participants, cobas to DxC; 12 equations"
+B1,">5 y older, after %",PA,33.87472388360384,30.83033557531655,36.97989354861774,"2017-18 participants, cobas to DxC; 12 equations"
+B1,>5 y: newly labelled %,PA,0.0,0.0,0.0,"2017-18 participants, cobas to DxC; 12 equations"
+B1,>5 y: label lost %,PA,7.487171761618029,6.257104810034079,8.948532391846554,"2017-18 participants, cobas to DxC; 12 equations"
+B1,"positive residual, before %",PA,57.263895284127294,53.63079817899975,61.002113461613185,"2017-18 participants, cobas to DxC; 12 equations"
+B1,"positive residual, after %",PA,47.660775238036614,43.84254375646894,51.54061688886496,"2017-18 participants, cobas to DxC; 12 equations"
+B1,positive residual: label changes %,PA,9.603120046090687,8.023903382827836,11.261574530355391,"2017-18 participants, cobas to DxC; 12 equations"
+B1,"mean shift, years",KDM,-2.1521802593216335,-2.16384420941073,-2.1406124526313284,"2017-18 participants, cobas to DxC; 12 equations"
+B1,">5 y older, before %",KDM,30.35210130526003,26.628675371401144,34.036448084829786,"2017-18 participants, cobas to DxC; 12 equations"
+B1,">5 y older, after %",KDM,19.059258078629515,16.314748843304386,21.87694807751161,"2017-18 participants, cobas to DxC; 12 equations"
+B1,>5 y: newly labelled %,KDM,0.0,0.0,0.0,"2017-18 participants, cobas to DxC; 12 equations"
+B1,>5 y: label lost %,KDM,11.292843226630517,9.566432211090202,12.843615943889205,"2017-18 participants, cobas to DxC; 12 equations"
+B1,"positive residual, before %",KDM,64.85484576063295,60.84213096751517,68.42444168594116,"2017-18 participants, cobas to DxC; 12 equations"
+B1,"positive residual, after %",KDM,44.463477071334424,40.14120828935711,48.75177092900151,"2017-18 participants, cobas to DxC; 12 equations"
+B1,positive residual: label changes %,KDM,20.39136868929852,17.818439941858987,22.918609274726194,"2017-18 participants, cobas to DxC; 12 equations"
+B1,"mean shift, years",EN,-3.4718851381222113,-3.494391544121565,-3.4503974190249838,"2017-18 participants, cobas to DxC; 12 equations + published differences"
+B1,">5 y older, before %",EN,59.45863096868943,55.858132653685495,62.66942049297747,"2017-18 participants, cobas to DxC; 12 equations + published differences"
+B1,">5 y older, after %",EN,34.032055802571854,30.38567141495981,37.498359062527854,"2017-18 participants, cobas to DxC; 12 equations + published differences"
+B1,>5 y: newly labelled %,EN,0.0,0.0,0.0,"2017-18 participants, cobas to DxC; 12 equations + published differences"
+B1,>5 y: label lost %,EN,25.42657516611757,23.937159509130378,26.804390607045463,"2017-18 participants, cobas to DxC; 12 equations + published differences"
+B1,"positive residual, before %",EN,78.60453650516656,75.48793838356534,81.59991480962519,"2017-18 participants, cobas to DxC; 12 equations + published differences"
+B1,"positive residual, after %",EN,54.14682491555487,50.1169865006706,57.767174004223605,"2017-18 participants, cobas to DxC; 12 equations + published differences"
+B1,positive residual: label changes %,EN,24.457711589611687,22.637929351422244,26.521291956588154,"2017-18 participants, cobas to DxC; 12 equations + published differences"
+B1,"mean shift, years",PA,-1.3689965137859457,-1.3788707860477627,-1.3589115513337138,"2017-18 participants, cobas to DxC; 12 equations + published differences"
+B1,">5 y older, before %",PA,41.361895645221864,37.905474785372334,44.99518281052508,"2017-18 participants, cobas to DxC; 12 equations + published differences"
+B1,">5 y older, after %",PA,32.31971077482309,29.256568967651187,35.647555046765255,"2017-18 participants, cobas to DxC; 12 equations + published differences"
+B1,>5 y: newly labelled %,PA,0.0,0.0,0.0,"2017-18 participants, cobas to DxC; 12 equations + published differences"
+B1,>5 y: label lost %,PA,9.04218487039878,7.787344241766329,10.40689157487577,"2017-18 participants, cobas to DxC; 12 equations + published differences"
+B1,"positive residual, before %",PA,57.263895284127294,53.558644954649345,60.8067197382357,"2017-18 participants, cobas to DxC; 12 equations + published differences"
+B1,"positive residual, after %",PA,45.714238665757925,41.62370295563095,49.54832625859311,"2017-18 participants, cobas to DxC; 12 equations + published differences"
+B1,positive residual: label changes %,PA,11.54965661836936,10.152287992598099,13.31595369851451,"2017-18 participants, cobas to DxC; 12 equations + published differences"
+B1,"mean shift, years",KDM,-2.4268413274353056,-2.438244026771911,-2.4147854776322673,"2017-18 participants, cobas to DxC; 12 equations + published differences"
+B1,">5 y older, before %",KDM,30.35210130526003,26.966790698675627,33.48315405355683,"2017-18 participants, cobas to DxC; 12 equations + published differences"
+B1,">5 y older, after %",KDM,17.45436894610328,14.623480333644999,20.190277553663112,"2017-18 participants, cobas to DxC; 12 equations + published differences"
+B1,>5 y: newly labelled %,KDM,0.0,0.0,0.0,"2017-18 participants, cobas to DxC; 12 equations + published differences"
+B1,>5 y: label lost %,KDM,12.897732359156754,10.938113043615209,14.670208078822297,"2017-18 participants, cobas to DxC; 12 equations + published differences"
+B1,"positive residual, before %",KDM,64.85484576063295,60.92726980074346,68.25224009300138,"2017-18 participants, cobas to DxC; 12 equations + published differences"
+B1,"positive residual, after %",KDM,42.46822792000032,38.40938419029353,46.07970405051924,"2017-18 participants, cobas to DxC; 12 equations + published differences"
+B1,positive residual: label changes %,KDM,22.38661784063263,20.155321723424795,24.830571124891545,"2017-18 participants, cobas to DxC; 12 equations + published differences"
+B1b,>5 y: newly labelled %,EN,17.98773752839999,15.203571881789989,20.832409674088797,"2015-16 participants, DxC to cobas; equation uncertainty"
+B1b,>5 y: label lost %,EN,0.0,0.0,0.0,"2015-16 participants, DxC to cobas; equation uncertainty"
+B1b,">5 y: net change, points",EN,17.98773752839999,15.203571881789989,20.832409674088797,"2015-16 participants, DxC to cobas; equation uncertainty"
+B1b,"mean shift, years",EN,2.6916952356458874,2.4700679126431817,2.9391759991702684,"2015-16 participants, DxC to cobas; equation uncertainty"
+B1b,>5 y: newly labelled %,PA,6.933447584732674,5.640522078149283,8.178447277874662,"2015-16 participants, DxC to cobas; equation uncertainty"
+B1b,>5 y: label lost %,PA,0.0,0.0,0.0,"2015-16 participants, DxC to cobas; equation uncertainty"
+B1b,">5 y: net change, points",PA,6.933447584732674,5.640522078149283,8.178447277874662,"2015-16 participants, DxC to cobas; equation uncertainty"
+B1b,"mean shift, years",PA,1.0880639694258765,0.9738890571788477,1.1992602613793752,"2015-16 participants, DxC to cobas; equation uncertainty"
+B1b,>5 y: newly labelled %,KDM,12.265742372683158,10.47820473079691,14.121138164244112,"2015-16 participants, DxC to cobas; equation uncertainty"
+B1b,>5 y: label lost %,KDM,0.0,0.0,0.0,"2015-16 participants, DxC to cobas; equation uncertainty"
+B1b,">5 y: net change, points",KDM,12.265742372683158,10.47820473079691,14.121138164244112,"2015-16 participants, DxC to cobas; equation uncertainty"
+B1b,"mean shift, years",KDM,2.1541780687701793,1.9426247847408473,2.3686045726645366,"2015-16 participants, DxC to cobas; equation uncertainty"
+B1b,>5 y: newly labelled %,EN,17.9661310990614,15.594346653287758,20.512697182609568,"2015-16 participants, DxC to cobas; equation uncertainty + split-sample scatter"
+B1b,>5 y: label lost %,EN,0.1918602582318967,0.016945522786213026,0.4938823810154638,"2015-16 participants, DxC to cobas; equation uncertainty + split-sample scatter"
+B1b,">5 y: net change, points",EN,17.774270840829505,15.335124362717242,20.372131918217708,"2015-16 participants, DxC to cobas; equation uncertainty + split-sample scatter"
+B1b,"mean shift, years",EN,2.6075596314947074,2.371739623719177,2.837198815846333,"2015-16 participants, DxC to cobas; equation uncertainty + split-sample scatter"
+B1b,>5 y: newly labelled %,PA,7.195675112416959,5.790014030131514,8.688242607189467,"2015-16 participants, DxC to cobas; equation uncertainty + split-sample scatter"
+B1b,>5 y: label lost %,PA,0.033341898792959526,0.0,0.1907383415118398,"2015-16 participants, DxC to cobas; equation uncertainty + split-sample scatter"
+B1b,">5 y: net change, points",PA,7.162333213623999,5.715646208111819,8.688242607189467,"2015-16 participants, DxC to cobas; equation uncertainty + split-sample scatter"
+B1b,"mean shift, years",PA,1.0846652135196606,0.9713125127228925,1.187831562837406,"2015-16 participants, DxC to cobas; equation uncertainty + split-sample scatter"
+B1b,>5 y: newly labelled %,KDM,12.34439970655547,10.527250125098943,14.317666557847957,"2015-16 participants, DxC to cobas; equation uncertainty + split-sample scatter"
+B1b,>5 y: label lost %,KDM,0.007285699776394525,0.0,0.07065069777615612,"2015-16 participants, DxC to cobas; equation uncertainty + split-sample scatter"
+B1b,">5 y: net change, points",KDM,12.337114006779073,10.527250125098943,14.3108753797613,"2015-16 participants, DxC to cobas; equation uncertainty + split-sample scatter"
+B1b,"mean shift, years",KDM,2.129705187714259,1.9137623879506487,2.326055948497521,"2015-16 participants, DxC to cobas; equation uncertainty + split-sample scatter"
+B1b,>5 y: newly labelled %,EN,23.98377604916992,21.25338552517872,26.728229334015182,"2015-16 participants, DxC to cobas; equation uncertainty + scatter, all 21 analytes"
+B1b,>5 y: label lost %,EN,0.17166711420471484,0.017391433083926752,0.4391328489218238,"2015-16 participants, DxC to cobas; equation uncertainty + scatter, all 21 analytes"
+B1b,">5 y: net change, points",EN,23.8121089349652,21.069212469390038,26.524230779210363,"2015-16 participants, DxC to cobas; equation uncertainty + scatter, all 21 analytes"
+B1b,"mean shift, years",EN,3.4134653206900465,3.1913840774320548,3.6587213012873114,"2015-16 participants, DxC to cobas; equation uncertainty + scatter, all 21 analytes"
+B1b,>5 y: newly labelled %,PA,9.296485562456311,7.651628345531675,10.934811018602879,"2015-16 participants, DxC to cobas; equation uncertainty + scatter, all 21 analytes"
+B1b,>5 y: label lost %,PA,0.014263048432653072,0.0,0.12026396025686645,"2015-16 participants, DxC to cobas; equation uncertainty + scatter, all 21 analytes"
+B1b,">5 y: net change, points",PA,9.282222514023658,7.598292842869934,10.913217507970172,"2015-16 participants, DxC to cobas; equation uncertainty + scatter, all 21 analytes"
+B1b,"mean shift, years",PA,1.3769651790964095,1.2750546340686266,1.4839474757484397,"2015-16 participants, DxC to cobas; equation uncertainty + scatter, all 21 analytes"
+B1b,>5 y: newly labelled %,KDM,14.24799901165922,12.35740085455282,16.121593804320167,"2015-16 participants, DxC to cobas; equation uncertainty + scatter, all 21 analytes"
+B1b,>5 y: label lost %,KDM,0.004001081520093262,0.0,0.048280745863220134,"2015-16 participants, DxC to cobas; equation uncertainty + scatter, all 21 analytes"
+B1b,">5 y: net change, points",KDM,14.243997930139127,12.35740085455282,16.121593804320167,"2015-16 participants, DxC to cobas; equation uncertainty + scatter, all 21 analytes"
+B1b,"mean shift, years",KDM,2.4058508008857924,2.212470256781855,2.6040414549385074,"2015-16 participants, DxC to cobas; equation uncertainty + scatter, all 21 analytes"
+B3,participants with complete non-laboratory data,n,41017.0,,,of 44101
+B3,Harrell's C 2011-14: non-laboratory age,NL,0.8005873598560571,,,
+B3,Harrell's C 2011-14: chronological age,age,0.7642930351659911,,,
+B3,"trend-adjusted step, chemistry 2017",NL,-0.28877578472060883,-1.5490430720057486,0.9714915025645311,interval across cycles
+B3,"trend-adjusted step, chemistry 2017",NL,-0.28877578472060883,-0.9738980471890174,0.31714628185107235,design-based interval
+B3,"trend-adjusted step, chemistry 2017",m_EN,4.296400384229958,2.389918542592839,6.202882225867078,interval across cycles
+B3,"trend-adjusted step, chemistry 2017",m_EN,4.296400384229958,3.6468250046780284,4.801951699709395,design-based interval
+B3,"trend-adjusted step, chemistry 2017",m_PA,-0.31210054332182957,-4.858424968408467,4.234223881764808,interval across cycles
+B3,"trend-adjusted step, chemistry 2017",m_PA,-0.31210054332182957,-0.9746773539514697,0.3314862512300486,design-based interval
+B3,"trend-adjusted step, chemistry 2017",m_KDM,1.6178553238700633,-1.4061764934793168,4.641887141219444,interval across cycles
+B3,"trend-adjusted step, chemistry 2017",m_KDM,1.6178553238700633,1.0930005269799132,2.156301752145153,design-based interval
+B3,"trend-adjusted step, chemistry 2017",d_EN,4.5851761689505555,2.700942507064978,6.469409830836133,interval across cycles
+B3,"trend-adjusted step, chemistry 2017",d_EN,4.5851761689505555,3.937521305815247,5.206459009534698,design-based interval
+B3,"trend-adjusted step, chemistry 2017",d_PA,-0.02332475860122396,-4.183362362328925,4.1367128451264765,interval across cycles
+B3,"trend-adjusted step, chemistry 2017",d_PA,-0.02332475860122396,-0.7464377952449748,0.6532881809278532,design-based interval
+B3,"trend-adjusted step, chemistry 2017",d_KDM,1.9066311085906498,-1.4682617947799126,5.281524011961212,interval across cycles
+B3,"trend-adjusted step, chemistry 2017",d_KDM,1.9066311085906498,1.2279546513738602,2.5624273765806866,design-based interval
+B3,"trend-adjusted step, chemistry 2017",m_EN_BIO,5.524822675722209,4.311158315018958,6.73848703642546,interval across cycles
+B3,"trend-adjusted step, chemistry 2017",m_EN_BIO,5.524822675722209,5.0921007118433,5.962187899560979,design-based interval
+B3,"trend-adjusted step, chemistry 2017",SBP,0.3105430556585257,-3.3151220592729675,3.936208170590019,interval across cycles
+B3,"trend-adjusted step, chemistry 2017",SBP,0.3105430556585257,-1.0259001107441235,1.5824250077324096,design-based interval
+B3,"trend-adjusted step, chemistry 2017",DBP,2.5746356377420656,-1.6244628089102613,6.773734084394393,interval across cycles
+B3,"trend-adjusted step, chemistry 2017",DBP,2.5746356377420656,1.2317369534726343,4.037344711877312,design-based interval
+B3,"trend-adjusted step, chemistry 2017",pulse,-0.479222195368754,-2.157743874201473,1.1992994834639648,interval across cycles
+B3,"trend-adjusted step, chemistry 2017",pulse,-0.479222195368754,-1.3923176786801958,0.5516366529546033,design-based interval
+B3,"trend-adjusted step, chemistry 2017",BMXBMI,0.2782446705431783,-0.23715780589675534,0.7936471469831119,interval across cycles
+B3,"trend-adjusted step, chemistry 2017",BMXBMI,0.2782446705431783,-0.41242119426565343,0.9761609682779357,design-based interval
+B3,"trend-adjusted step, chemistry 2017",BMXWAIST,0.1622808239050572,-1.0360182314316806,1.3605798792417951,interval across cycles
+B3,"trend-adjusted step, chemistry 2017",BMXWAIST,0.1622808239050572,-1.5513452982459974,1.8641014021905329,design-based interval
+B3,"trend-adjusted step, chemistry 2017",srh_poor,0.0038438375353785957,-0.041253876100744366,0.04894155117150156,interval across cycles
+B3,"trend-adjusted step, chemistry 2017",srh_poor,0.0038438375353785957,-0.026347639790253556,0.03505941129264413,design-based interval
+B3,"trend-adjusted step, chemistry 2017",cs,-0.002997684998295871,-0.03718383033028522,0.031188460333693477,interval across cycles
+B3,"trend-adjusted step, chemistry 2017",cs,-0.002997684998295871,-0.03400045969212159,0.029541272063877348,design-based interval
+B3,"trend-adjusted step, CBC 2012",NL,0.6017781284892896,-0.10939498673343462,1.3129512437120137,interval across cycles
+B3,"trend-adjusted step, CBC 2012",NL,0.6017781284892896,0.10906750764318375,1.0746304103218702,design-based interval
+B3,"trend-adjusted step, CBC 2012",m_EN,0.7649447556803993,-6.968961662442938,8.498851173803736,interval across cycles
+B3,"trend-adjusted step, CBC 2012",m_EN,0.7649447556803993,0.1407228938580966,1.362520629481479,design-based interval
+B3,"trend-adjusted step, CBC 2012",m_PA,3.003008282609466,0.6372123342080491,5.368804231010882,interval across cycles
+B3,"trend-adjusted step, CBC 2012",m_PA,3.003008282609466,2.433959096330715,3.7065078319636577,design-based interval
+B3,"trend-adjusted step, CBC 2012",m_KDM,1.0923343496402205,-3.080109327249249,5.26477802652969,interval across cycles
+B3,"trend-adjusted step, CBC 2012",m_KDM,1.0923343496402205,0.6346831943456592,1.565546701919623,design-based interval
+B3,"trend-adjusted step, CBC 2012",d_EN,0.16316662719107686,-7.91040597496023,8.236739229342383,interval across cycles
+B3,"trend-adjusted step, CBC 2012",d_EN,0.16316662719107686,-0.48891609742069153,0.718048053584831,design-based interval
+B3,"trend-adjusted step, CBC 2012",d_PA,2.401230154120182,-0.5508177521792592,5.353278060419623,interval across cycles
+B3,"trend-adjusted step, CBC 2012",d_PA,2.401230154120182,1.852071760866093,3.0350300697792267,design-based interval
+B3,"trend-adjusted step, CBC 2012",d_KDM,0.4905562211509322,-4.210432769335074,5.191545211636938,interval across cycles
+B3,"trend-adjusted step, CBC 2012",d_KDM,0.4905562211509322,-0.1325458576005351,1.1068738603943746,design-based interval
+B3,"trend-adjusted step, CBC 2012",m_EN_BIO,-0.2996164776244048,-9.023459651140962,8.424226695892154,interval across cycles
+B3,"trend-adjusted step, CBC 2012",m_EN_BIO,-0.2996164776244048,-0.7996943693884988,0.1378259456702045,design-based interval
+B3,"trend-adjusted step, CBC 2012",SBP,1.999011961117652,-1.9445410500537164,5.94256497228902,interval across cycles
+B3,"trend-adjusted step, CBC 2012",SBP,1.999011961117652,0.4739849784137858,3.583216342002136,design-based interval
+B3,"trend-adjusted step, CBC 2012",DBP,-1.5345602370091251,-6.167887530806169,3.098767056787919,interval across cycles
+B3,"trend-adjusted step, CBC 2012",DBP,-1.5345602370091251,-2.9970493485033667,-0.15768778180906218,design-based interval
+B3,"trend-adjusted step, CBC 2012",pulse,0.0825109305561097,-1.7637821597583887,1.9288040208706079,interval across cycles
+B3,"trend-adjusted step, CBC 2012",pulse,0.0825109305561097,-1.1196665622153497,1.1290984165797233,design-based interval
+B3,"trend-adjusted step, CBC 2012",BMXBMI,0.15421087372543826,-0.5100117648153212,0.8184335122661978,interval across cycles
+B3,"trend-adjusted step, CBC 2012",BMXBMI,0.15421087372543826,-0.47676808301818374,0.7532317392992149,design-based interval
+B3,"trend-adjusted step, CBC 2012",BMXWAIST,0.4342585743857388,-0.4308270860050867,1.2993442347765642,interval across cycles
+B3,"trend-adjusted step, CBC 2012",BMXWAIST,0.4342585743857388,-0.9318047479977497,1.8758271503580226,design-based interval
+B3,"trend-adjusted step, CBC 2012",srh_poor,0.013494478237857975,-0.02211851015567283,0.04910746663138878,interval across cycles
+B3,"trend-adjusted step, CBC 2012",srh_poor,0.013494478237857975,-0.01970152798439201,0.049088265315511415,design-based interval
+B3,"trend-adjusted step, CBC 2012",cs,0.01832775352490275,-0.008379276883202603,0.045034783933008096,interval across cycles
+B3,"trend-adjusted step, CBC 2012",cs,0.01832775352490275,-0.012596019556712268,0.049223410650557575,design-based interval
+B3,linear trend 2005-2018 per decade,NL,-0.3861028385777131,-0.7318235369274445,-0.04694602299884174,design-based interval
+B3,linear trend 2005-2018 per decade,m_EN,3.7404725715156326,3.325948637008129,4.116272712027905,design-based interval
+B3,linear trend 2005-2018 per decade,m_PA,3.6534538400291705,3.2945295461066104,4.027349154834868,design-based interval
+B3,linear trend 2005-2018 per decade,m_KDM,1.70929332920044,1.3894987689972955,2.0147632537317737,design-based interval
+B3,linear trend 2005-2018 per decade,d_EN,4.126575410093329,3.6912487194086325,4.516339840038807,design-based interval
+B3,linear trend 2005-2018 per decade,d_PA,4.039556678606891,3.593999676265372,4.4668308773188095,design-based interval
+B3,linear trend 2005-2018 per decade,d_KDM,2.095396167778159,1.7039379101491947,2.501423449978878,design-based interval
+B3,linear trend 2005-2018 per decade,m_EN_BIO,2.1324652561700774,1.8520853811047184,2.3915558757700524,design-based interval
+B3,linear trend 2005-2018 per decade,SBP,0.6079115710184855,-0.23460232136650544,1.505876187760862,design-based interval
+B3,linear trend 2005-2018 per decade,DBP,1.2834956756596911,0.4110190825475614,2.140834893756726,design-based interval
+B3,linear trend 2005-2018 per decade,pulse,-0.6187589202137684,-1.181519515317609,-0.03794225747880892,design-based interval
+B3,linear trend 2005-2018 per decade,BMXBMI,1.0958960275003378,0.656711366811329,1.5035669257402278,design-based interval
+B3,linear trend 2005-2018 per decade,BMXWAIST,2.7418340253145312,1.6131329602665798,3.8030320774761917,design-based interval
+B3,linear trend 2005-2018 per decade,srh_poor,0.011632447623476339,-0.007621579540034086,0.031161960286121695,design-based interval
+B3,linear trend 2005-2018 per decade,cs,-0.04976582277195148,-0.07191680736094337,-0.02855221764356979,design-based interval
+B3,"cycle mean minus 2005-10 mean, 1999-00",NL,-0.18878494615066188,-0.6883465342053766,0.2847922651971864,design-based interval
+B3,"cycle mean minus 2005-10 mean, 2001-02",NL,-0.15577178302110894,-0.5985908508408585,0.2588566328508855,design-based interval
+B3,"cycle mean minus 2005-10 mean, 2003-04",NL,0.4304758917988849,-0.04183137353274534,0.9357127820952155,design-based interval
+B3,"cycle mean minus 2005-10 mean, 2005-06",NL,0.13630109097380938,-0.13245794322661802,0.43032209672190463,design-based interval
+B3,"cycle mean minus 2005-10 mean, 2007-08",NL,0.21693304643198275,-0.2069712084306726,0.6057132075183177,design-based interval
+B3,"cycle mean minus 2005-10 mean, 2009-10",NL,-0.3532341374057921,-0.6039982751010659,-0.11325782771529933,design-based interval
+B3,"cycle mean minus 2005-10 mean, 2011-12",NL,-0.35971900134927637,-0.7711418243897817,0.012215998845711154,design-based interval
+B3,"cycle mean minus 2005-10 mean, 2013-14",NL,-0.08105299854221926,-0.5020737966219444,0.34210633755972203,design-based interval
+B3,"cycle mean minus 2005-10 mean, 2015-16",NL,-0.05306818223454712,-0.5395893646024177,0.44349669442123363,design-based interval
+B3,"cycle mean minus 2005-10 mean, 2017-18",NL,-0.49515043488141686,-0.9410155433161977,-0.05975103258737642,design-based interval
+B3,Cox coefficient per SD,RIDAGEYR,1.375598452609382,,,
+B3,Cox coefficient per SD,female,-0.13497051619040912,,,
+B3,Cox coefficient per SD,SBP,0.1271213318373243,,,
+B3,Cox coefficient per SD,DBP,-0.05926443303794911,,,
+B3,Cox coefficient per SD,pulse,0.16020981276294338,,,
+B3,Cox coefficient per SD,BMXBMI,-0.46433656886350505,,,
+B3,Cox coefficient per SD,bmi2,0.17980328612311275,,,
+B3,Cox coefficient per SD,BMXWAIST,0.4145934621346852,,,
+B3,Cox coefficient per SD,srh_poor,0.22432778830378441,,,
+B3,Cox coefficient per SD,cs,0.35050422051565977,,,
+B3,Cox coefficient per SD,fs,0.10766420063792886,,,
+B2,"digestive cancer, n",n,290.0,,,
+B2,"OR cursmoke, not adjusted for cycle",EN,2.051621798763095,1.9181562350481922,2.1943739139967224,"prevalence 24.9% in 1999-00, 18.0% in 2017-18"
+B2,"OR cursmoke, adjusted for cycle",EN,2.2862047418969933,2.132461344356188,2.451032529009477,"prevalence 24.9% in 1999-00, 18.0% in 2017-18"
+B2,"OR cursmoke, not adjusted for cycle",PA,1.9152356755671545,1.7942472464168602,2.0443825121038826,"prevalence 24.9% in 1999-00, 18.0% in 2017-18"
+B2,"OR cursmoke, adjusted for cycle",PA,2.1660351981548356,2.0308846868774095,2.3101796522280167,"prevalence 24.9% in 1999-00, 18.0% in 2017-18"
+B2,"OR cursmoke, not adjusted for cycle",KDM,1.6490207245167694,1.5534860100050418,1.7504305364661672,"prevalence 24.9% in 1999-00, 18.0% in 2017-18"
+B2,"OR cursmoke, adjusted for cycle",KDM,1.7388432504824132,1.6376738869933316,1.8462624786057642,"prevalence 24.9% in 1999-00, 18.0% in 2017-18"
+B2,"OR obese, not adjusted for cycle",EN,1.8763906459586621,1.7687349506128893,1.9905989051786128,"prevalence 30.6% in 1999-00, 43.4% in 2017-18"
+B2,"OR obese, adjusted for cycle",EN,1.8400955104956387,1.7457126143391142,1.9395812689524767,"prevalence 30.6% in 1999-00, 43.4% in 2017-18"
+B2,"OR obese, not adjusted for cycle",PA,2.5586409492865614,2.429501348000122,2.6946449372234333,"prevalence 30.6% in 1999-00, 43.4% in 2017-18"
+B2,"OR obese, adjusted for cycle",PA,2.4860334300739684,2.3634671228377226,2.614955865358018,"prevalence 30.6% in 1999-00, 43.4% in 2017-18"
+B2,"OR obese, not adjusted for cycle",KDM,2.285937267648668,2.1585683375177998,2.4208217552352416,"prevalence 30.6% in 1999-00, 43.4% in 2017-18"
+B2,"OR obese, adjusted for cycle",KDM,2.2309121153527145,2.113493332190551,2.354854302411777,"prevalence 30.6% in 1999-00, 43.4% in 2017-18"
+B2,"OR statin, not adjusted for cycle",EN,1.4220597174350584,1.3012316259249077,1.554107508349309,"prevalence 7.5% in 1999-00, 16.6% in 2017-18"
+B2,"OR statin, adjusted for cycle",EN,1.4558688363315258,1.3374957269181804,1.5847183852206594,"prevalence 7.5% in 1999-00, 16.6% in 2017-18"
+B2,"OR statin, not adjusted for cycle",PA,1.794065748227781,1.650005721269737,1.9507034839171513,"prevalence 7.5% in 1999-00, 16.6% in 2017-18"
+B2,"OR statin, adjusted for cycle",PA,1.6795655803481206,1.5422425230466592,1.8291160414364833,"prevalence 7.5% in 1999-00, 16.6% in 2017-18"
+B2,"OR statin, not adjusted for cycle",KDM,1.5089275342966286,1.3928021015893821,1.634734971436563,"prevalence 7.5% in 1999-00, 16.6% in 2017-18"
+B2,"OR statin, adjusted for cycle",KDM,1.4569687606248862,1.3495168032563623,1.57297631590406,"prevalence 7.5% in 1999-00, 16.6% in 2017-18"
+B2,"OR diabetes, not adjusted for cycle",EN,3.0244274279893926,2.734430656862245,3.345179459650619,"prevalence 6.1% in 1999-00, 11.3% in 2017-18"
+B2,"OR diabetes, adjusted for cycle",EN,3.1440255617491633,2.833159580738796,3.4890010432643837,"prevalence 6.1% in 1999-00, 11.3% in 2017-18"
+B2,"OR diabetes, not adjusted for cycle",PA,6.02672649387725,5.487623640296539,6.618790684785236,"prevalence 6.1% in 1999-00, 11.3% in 2017-18"
+B2,"OR diabetes, adjusted for cycle",PA,6.324346355402321,5.747118262819977,6.959549985572221,"prevalence 6.1% in 1999-00, 11.3% in 2017-18"
+B2,"OR diabetes, not adjusted for cycle",KDM,4.195207654414048,3.8382529597212254,4.585358872473194,"prevalence 6.1% in 1999-00, 11.3% in 2017-18"
+B2,"OR diabetes, adjusted for cycle",KDM,4.232872683527664,3.87182106165199,4.627592770857533,"prevalence 6.1% in 1999-00, 11.3% in 2017-18"
+B2,"OR srh_poor, not adjusted for cycle",EN,2.296395844704056,2.1269424009421614,2.4793496397636847,"prevalence 16.6% in 1999-00, 18.2% in 2017-18"
+B2,"OR srh_poor, adjusted for cycle",EN,2.4640240109807494,2.2961662263485167,2.6441527869455426,"prevalence 16.6% in 1999-00, 18.2% in 2017-18"
+B2,"OR srh_poor, not adjusted for cycle",PA,2.3358542114533636,2.1782011280435585,2.5049178548838325,"prevalence 16.6% in 1999-00, 18.2% in 2017-18"
+B2,"OR srh_poor, adjusted for cycle",PA,2.4780579024041924,2.3128607446075913,2.6550543442725654,"prevalence 16.6% in 1999-00, 18.2% in 2017-18"
+B2,"OR srh_poor, not adjusted for cycle",KDM,2.1151293374433973,1.9723155427116301,2.268284165100173,"prevalence 16.6% in 1999-00, 18.2% in 2017-18"
+B2,"OR srh_poor, adjusted for cycle",KDM,2.1734938578441527,2.0332295122855197,2.323434477781115,"prevalence 16.6% in 1999-00, 18.2% in 2017-18"
+B2,"OR cvd_, not adjusted for cycle",EN,2.586775062978493,2.3187931455556896,2.8857275342875903,"prevalence 7.6% in 1999-00, 8.6% in 2017-18"
+B2,"OR cvd_, adjusted for cycle",EN,2.7895488897269662,2.492766320009826,3.1216656554258466,"prevalence 7.6% in 1999-00, 8.6% in 2017-18"
+B2,"OR cvd_, not adjusted for cycle",PA,2.408271214966652,2.201342643518769,2.634651294251142,"prevalence 7.6% in 1999-00, 8.6% in 2017-18"
+B2,"OR cvd_, adjusted for cycle",PA,2.622133278285928,2.396369721381291,2.8691661673689284,"prevalence 7.6% in 1999-00, 8.6% in 2017-18"
+B2,"OR cvd_, not adjusted for cycle",KDM,2.2521612734485186,2.048192997480531,2.476441628235509,"prevalence 7.6% in 1999-00, 8.6% in 2017-18"
+B2,"OR cvd_, adjusted for cycle",KDM,2.327133484339943,2.1141578850244214,2.561563775485768,"prevalence 7.6% in 1999-00, 8.6% in 2017-18"
+B2,"OR cancer_, not adjusted for cycle",EN,1.2061302834596388,1.0919793940400238,1.332214022186126,"prevalence 6.0% in 1999-00, 9.6% in 2017-18"
+B2,"OR cancer_, adjusted for cycle",EN,1.2015748748742985,1.0779019072258158,1.3394374481116118,"prevalence 6.0% in 1999-00, 9.6% in 2017-18"
+B2,"OR cancer_, not adjusted for cycle",PA,1.1755957976061053,1.0652391841831215,1.2973851317804654,"prevalence 6.0% in 1999-00, 9.6% in 2017-18"
+B2,"OR cancer_, adjusted for cycle",PA,1.122509159109557,1.006250189178818,1.2522003233739805,"prevalence 6.0% in 1999-00, 9.6% in 2017-18"
+B2,"OR cancer_, not adjusted for cycle",KDM,1.1161878680942103,1.0114737366422475,1.231742665920902,"prevalence 6.0% in 1999-00, 9.6% in 2017-18"
+B2,"OR cancer_, adjusted for cycle",KDM,1.0906934367324996,0.9813424977616536,1.2122293446424057,"prevalence 6.0% in 1999-00, 9.6% in 2017-18"
+B2,"OR htn_, not adjusted for cycle",EN,1.5876471356467,1.4814408580052778,1.7014674691240297,"prevalence 24.3% in 1999-00, 31.6% in 2017-18"
+B2,"OR htn_, adjusted for cycle",EN,1.6406102501185684,1.5362176915959136,1.7520967292063387,"prevalence 24.3% in 1999-00, 31.6% in 2017-18"
+B2,"OR htn_, not adjusted for cycle",PA,1.8432368884997656,1.734425626722649,1.958874554653702,"prevalence 24.3% in 1999-00, 31.6% in 2017-18"
+B2,"OR htn_, adjusted for cycle",PA,1.840548594808674,1.7358732323779404,1.951536014649842,"prevalence 24.3% in 1999-00, 31.6% in 2017-18"
+B2,"OR htn_, not adjusted for cycle",KDM,1.6416586099258141,1.5308714534250796,1.7604632874392094,"prevalence 24.3% in 1999-00, 31.6% in 2017-18"
+B2,"OR htn_, adjusted for cycle",KDM,1.6323124102080424,1.52747079114653,1.7443500850967102,"prevalence 24.3% in 1999-00, 31.6% in 2017-18"
+B2,"OR digca, not adjusted for cycle",EN,1.4173692733056917,0.9921732270141467,2.024783175168725,"prevalence 0.4% in 1999-00, 0.6% in 2017-18"
+B2,"OR digca, adjusted for cycle",EN,1.454393973964403,1.0029421927247877,2.1090565805764308,"prevalence 0.4% in 1999-00, 0.6% in 2017-18"
+B2,"OR digca, not adjusted for cycle",PA,1.594416447239568,1.1605498953605236,2.190482130402783,"prevalence 0.4% in 1999-00, 0.6% in 2017-18"
+B2,"OR digca, adjusted for cycle",PA,1.6010963408952001,1.12056250154608,2.287698802423812,"prevalence 0.4% in 1999-00, 0.6% in 2017-18"
+B2,"OR digca, not adjusted for cycle",KDM,1.3294833650063154,0.9616319842627218,1.83804828328757,"prevalence 0.4% in 1999-00, 0.6% in 2017-18"
+B2,"OR digca, adjusted for cycle",KDM,1.3372052371427354,0.9478062478723702,1.8865858399392443,"prevalence 0.4% in 1999-00, 0.6% in 2017-18"
+B4,cursmoke: difference 2011-12,EN,2.4384483855728254,1.7566558093032796,3.1956226868209106,
+B4,cursmoke: difference 2013-14,EN,2.7076716032966686,2.0552531444960644,3.369631740223092,
+B4,cursmoke: difference 2015-16,EN,2.5743989559607945,2.1951749197497095,2.9458145809644805,
+B4,cursmoke: difference 2017-18,EN,2.5495765276807556,1.8873639417194008,3.155537310971588,
+B4,cursmoke: change 2011-12 to 2013-14,EN,0.26922321772384317,-0.6448119406638138,1.1534730860756892,
+B4,cursmoke: change 2015-16 to 2017-18,EN,-0.02482242828003889,-0.7962176231872137,0.674841726326362,
+B4,cursmoke: difference 2011-12,PA,2.4086558923487806,1.8548031180794593,2.9802681055810614,
+B4,cursmoke: difference 2013-14,PA,2.2653637390649726,1.7551442059502966,2.799255669596313,
+B4,cursmoke: difference 2015-16,PA,2.1787496660234043,1.550227000735776,2.73559719695996,
+B4,cursmoke: difference 2017-18,PA,2.0549728961774654,1.080010598165934,2.9695684278451253,
+B4,cursmoke: change 2011-12 to 2013-14,PA,-0.14329215328380807,-0.8606313992248731,0.6142505771901249,
+B4,cursmoke: change 2015-16 to 2017-18,PA,-0.12377676984593888,-1.26410636039073,0.9392632348154388,
+B4,cursmoke: difference 2011-12,KDM,1.4795362475675982,0.9787230568327632,1.9957068043778352,
+B4,cursmoke: difference 2013-14,KDM,1.8108324561372635,1.4884599753295569,2.1764009645272595,
+B4,cursmoke: difference 2015-16,KDM,1.6330734711317592,1.1105764040803052,2.1225215606111383,
+B4,cursmoke: difference 2017-18,KDM,1.4883419920387964,0.8166675286842654,2.2038879520849206,
+B4,cursmoke: change 2011-12 to 2013-14,KDM,0.33129620856966535,-0.2600217297396736,0.9401461754434969,
+B4,cursmoke: change 2015-16 to 2017-18,KDM,-0.1447314790929628,-1.0726906894021975,0.7050027578701517,
+B4,obese: difference 2011-12,EN,1.8282764255565958,1.4586937272449605,2.2116301997073093,
+B4,obese: difference 2013-14,EN,2.22705893284837,1.9770633631639856,2.5214250086087016,
+B4,obese: difference 2015-16,EN,1.9498976877119147,1.5448343938129763,2.3951587482705516,
+B4,obese: difference 2017-18,EN,1.6163040928340222,1.2254891106968022,1.9886288436445148,
+B4,obese: change 2011-12 to 2013-14,EN,0.39878250729177434,-0.046445583397791895,0.8777391886866392,
+B4,obese: change 2015-16 to 2017-18,EN,-0.33359359487789253,-0.9742097630562475,0.19629193798536118,
+B4,obese: difference 2011-12,PA,3.231412486344275,2.701131897040675,3.775674334911282,
+B4,obese: difference 2013-14,PA,4.066511882650854,3.6733358736152644,4.492145501070947,
+B4,obese: difference 2015-16,PA,3.5358412157950068,3.0335344238048187,4.041597131670752,
+B4,obese: difference 2017-18,PA,3.4997619926264396,2.998633993319763,3.967934678795664,
+B4,obese: change 2011-12 to 2013-14,PA,0.8350993963065791,0.12939564688863203,1.5238123910010983,
+B4,obese: change 2015-16 to 2017-18,PA,-0.036079223168567154,-0.7728562251677078,0.6217701932623281,
+B4,obese: difference 2011-12,KDM,2.5348744826353986,2.131335933838401,2.9650952058456856,
+B4,obese: difference 2013-14,KDM,2.753069829821581,2.4458737316052317,3.0735257514520695,
+B4,obese: difference 2015-16,KDM,2.492532687338119,2.062708758628404,2.8850568119593496,
+B4,obese: difference 2017-18,KDM,2.3315910119707994,1.919933909030504,2.691473141037974,
+B4,obese: change 2011-12 to 2013-14,KDM,0.2181953471861826,-0.28323462391893645,0.7653603222703145,
+B4,obese: change 2015-16 to 2017-18,KDM,-0.16094167536731963,-0.7566948190140219,0.42144386293517744,
+B4,diabetes: difference 2011-12,EN,4.691698037459342,3.8938103835255014,5.346128955063457,
+B4,diabetes: difference 2013-14,EN,4.596086848678996,3.901072347459021,5.293175183633315,
+B4,diabetes: difference 2015-16,EN,4.122355416738389,3.5122222675822896,4.694812575709071,
+B4,diabetes: difference 2017-18,EN,4.090326757270705,3.3771925255511377,4.708731675097196,
+B4,diabetes: change 2011-12 to 2013-14,EN,-0.09561118878034591,-1.1417973019126233,0.8467659602215644,
+B4,diabetes: change 2015-16 to 2017-18,EN,-0.032028659467684406,-0.9185842174258847,0.8848504249075931,
+B4,diabetes: difference 2011-12,PA,10.161735129152545,8.699137733764847,11.718549583058943,
+B4,diabetes: difference 2013-14,PA,11.148967621080054,9.981966530615075,12.305325377735823,
+B4,diabetes: difference 2015-16,PA,9.241275912514652,8.44032705857208,10.07627987398431,
+B4,diabetes: difference 2017-18,PA,8.515393381977677,7.396675746138202,9.504964068615369,
+B4,diabetes: change 2011-12 to 2013-14,PA,0.9872324919275091,-0.9072649711846684,2.7876874540973247,
+B4,diabetes: change 2015-16 to 2017-18,PA,-0.7258825305369747,-2.166290998888392,0.6497406094777578,
+B4,diabetes: difference 2011-12,KDM,6.476211232228195,5.511943879292504,7.465083201909884,
+B4,diabetes: difference 2013-14,KDM,6.794103134483457,6.134861022482298,7.4714050126654294,
+B4,diabetes: difference 2015-16,KDM,5.471190001931855,4.945933102474032,6.043183606116289,
+B4,diabetes: difference 2017-18,KDM,5.339068570084398,4.659553740334388,6.01092342964356,
+B4,diabetes: change 2011-12 to 2013-14,KDM,0.317891902255262,-0.9842095389106447,1.5180754375811878,
+B4,diabetes: change 2015-16 to 2017-18,KDM,-0.13212143184745706,-1.1010904475725813,0.7739117438704705,
+B2,"simulated exposure, rising 10% to 40%: mean OR",EN,1.1478442814164207,1.0858372990450078,1.2151356589445386,as measured; not adjusted for cycle
+B2,"simulated exposure, rising 10% to 40%: false-positive rate %",EN,100.0,,,as measured; not adjusted for cycle
+B2,"simulated exposure, rising 10% to 40%: mean OR",EN,0.9993764476396699,0.9388893089832208,1.0625196445042941,as measured; adjusted for cycle
+B2,"simulated exposure, rising 10% to 40%: false-positive rate %",EN,4.5,,,as measured; adjusted for cycle
+B2,"simulated exposure, rising 10% to 40%: mean OR",EN,0.8953830581669721,0.8466303053955532,0.9457775594588846,level shifts removed; not adjusted for cycle
+B2,"simulated exposure, rising 10% to 40%: false-positive rate %",EN,94.75,,,level shifts removed; not adjusted for cycle
+B2,"simulated exposure, rising 10% to 40%: mean OR",PA,1.266856638912785,1.1938814416928285,1.3328120877455523,as measured; not adjusted for cycle
+B2,"simulated exposure, rising 10% to 40%: false-positive rate %",PA,100.0,,,as measured; not adjusted for cycle
+B2,"simulated exposure, rising 10% to 40%: mean OR",PA,0.9982471688779677,0.9376869990951607,1.0550224008953366,as measured; adjusted for cycle
+B2,"simulated exposure, rising 10% to 40%: false-positive rate %",PA,3.75,,,as measured; adjusted for cycle
+B2,"simulated exposure, rising 10% to 40%: mean OR",PA,1.0202468920813277,0.964898749559718,1.0786798940751061,level shifts removed; not adjusted for cycle
+B2,"simulated exposure, rising 10% to 40%: false-positive rate %",PA,7.75,,,level shifts removed; not adjusted for cycle
+B2,"simulated exposure, rising 10% to 40%: mean OR",KDM,1.1447961721781614,1.0854855690514298,1.2115950975970098,as measured; not adjusted for cycle
+B2,"simulated exposure, rising 10% to 40%: false-positive rate %",KDM,99.25,,,as measured; not adjusted for cycle
+B2,"simulated exposure, rising 10% to 40%: mean OR",KDM,1.0000987000382309,0.9449425599843713,1.0607587726856487,as measured; adjusted for cycle
+B2,"simulated exposure, rising 10% to 40%: false-positive rate %",KDM,5.0,,,as measured; adjusted for cycle
+B2,"simulated exposure, rising 10% to 40%: mean OR",KDM,0.9479168991740581,0.9007600889915975,1.0021669673594058,level shifts removed; not adjusted for cycle
+B2,"simulated exposure, rising 10% to 40%: false-positive rate %",KDM,40.25,,,level shifts removed; not adjusted for cycle
+B2,"simulated exposure, falling 40% to 10%: mean OR",EN,0.864520023017674,0.8136534361534854,0.9116560905563019,as measured; not adjusted for cycle
+B2,"simulated exposure, falling 40% to 10%: false-positive rate %",EN,99.5,,,as measured; not adjusted for cycle
+B2,"simulated exposure, falling 40% to 10%: mean OR",EN,0.9981310530193118,0.9350295237482332,1.0523614422313967,as measured; adjusted for cycle
+B2,"simulated exposure, falling 40% to 10%: false-positive rate %",EN,6.25,,,as measured; adjusted for cycle
+B2,"simulated exposure, falling 40% to 10%: mean OR",EN,1.1185284960813549,1.0523521375653297,1.1783341372244773,level shifts removed; not adjusted for cycle
+B2,"simulated exposure, falling 40% to 10%: false-positive rate %",EN,93.75,,,level shifts removed; not adjusted for cycle
+B2,"simulated exposure, falling 40% to 10%: mean OR",PA,0.7753215027375455,0.7299031340332595,0.822536339836311,as measured; not adjusted for cycle
+B2,"simulated exposure, falling 40% to 10%: false-positive rate %",PA,100.0,,,as measured; not adjusted for cycle
+B2,"simulated exposure, falling 40% to 10%: mean OR",PA,1.0001744138943534,0.9353445861034408,1.0638750650225248,as measured; adjusted for cycle
+B2,"simulated exposure, falling 40% to 10%: false-positive rate %",PA,6.75,,,as measured; adjusted for cycle
+B2,"simulated exposure, falling 40% to 10%: mean OR",PA,0.9786029359259253,0.9192552000698261,1.0305973213458495,level shifts removed; not adjusted for cycle
+B2,"simulated exposure, falling 40% to 10%: false-positive rate %",PA,8.25,,,level shifts removed; not adjusted for cycle
+B2,"simulated exposure, falling 40% to 10%: mean OR",KDM,0.868516462266356,0.8210164275340567,0.9213777145861954,as measured; not adjusted for cycle
+B2,"simulated exposure, falling 40% to 10%: false-positive rate %",KDM,99.5,,,as measured; not adjusted for cycle
+B2,"simulated exposure, falling 40% to 10%: mean OR",KDM,0.9998516164884733,0.9397290203794728,1.0626576568315202,as measured; adjusted for cycle
+B2,"simulated exposure, falling 40% to 10%: false-positive rate %",KDM,5.5,,,as measured; adjusted for cycle
+B2,"simulated exposure, falling 40% to 10%: mean OR",KDM,1.0547615614590093,0.9959444558049532,1.1164689271759822,level shifts removed; not adjusted for cycle
+B2,"simulated exposure, falling 40% to 10%: false-positive rate %",KDM,40.75,,,level shifts removed; not adjusted for cycle
+B2,"simulated exposure, constant 25%: mean OR",EN,1.000408876712916,0.9424288058821713,1.0677289325525994,as measured; not adjusted for cycle
+B2,"simulated exposure, constant 25%: false-positive rate %",EN,6.25,,,as measured; not adjusted for cycle
+B2,"simulated exposure, constant 25%: mean OR",EN,1.0009150225616301,0.942133779278948,1.0643882222970773,as measured; adjusted for cycle
+B2,"simulated exposure, constant 25%: false-positive rate %",EN,5.25,,,as measured; adjusted for cycle
+B2,"simulated exposure, constant 25%: mean OR",EN,1.000887352740933,0.9415669228116916,1.0633391638295304,level shifts removed; not adjusted for cycle
+B2,"simulated exposure, constant 25%: false-positive rate %",EN,6.25,,,level shifts removed; not adjusted for cycle
+B2,"simulated exposure, constant 25%: mean OR",PA,1.0011722154148643,0.9411296078280187,1.063011386748637,as measured; not adjusted for cycle
+B2,"simulated exposure, constant 25%: false-positive rate %",PA,7.000000000000001,,,as measured; not adjusted for cycle
+B2,"simulated exposure, constant 25%: mean OR",PA,1.0010066018761443,0.9362054392904161,1.0655597792275713,as measured; adjusted for cycle
+B2,"simulated exposure, constant 25%: false-positive rate %",PA,7.000000000000001,,,as measured; adjusted for cycle
+B2,"simulated exposure, constant 25%: mean OR",PA,0.9988672645340909,0.9388625748888009,1.0644633756949324,level shifts removed; not adjusted for cycle
+B2,"simulated exposure, constant 25%: false-positive rate %",PA,8.25,,,level shifts removed; not adjusted for cycle
+B2,"simulated exposure, constant 25%: mean OR",KDM,0.999972417763748,0.9403379192027722,1.0629449253043743,as measured; not adjusted for cycle
+B2,"simulated exposure, constant 25%: false-positive rate %",KDM,6.75,,,as measured; not adjusted for cycle
+B2,"simulated exposure, constant 25%: mean OR",KDM,1.0001842171390414,0.9421323428689105,1.06304439380216,as measured; adjusted for cycle
+B2,"simulated exposure, constant 25%: false-positive rate %",KDM,7.249999999999999,,,as measured; adjusted for cycle
+B2,"simulated exposure, constant 25%: mean OR",KDM,0.99965286069388,0.9439988994129432,1.0580968580954,level shifts removed; not adjusted for cycle
+B2,"simulated exposure, constant 25%: false-positive rate %",KDM,6.0,,,level shifts removed; not adjusted for cycle
