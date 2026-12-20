@@ -59,3 +59,12 @@ v16_strength.py  same-person conversion between platforms, non-laboratory contro
                  at both changes; exploratory, added after the main results (results/v16_t_strength.csv). Also needs BMX*, MCQ* files in data/.
 v16_fig1.py      Figure 1
 v13_measures.py writes its table only when run with more than one resample, because other scripts execute it for its functions.
+
+v17 additions (December 2026):
+v17_persistence.py  persistence of the 2017 shift in the independent August 2021-August 2023 sample: classification and standardised means as measured,
+                    after the 2017 conversion alone and after the inverse 2021 forward equations plus the 2017 conversion; segmented model of Table 3
+                    with 2021-2023 as a second post-change point (results/v17_t_persistence.csv). Run: python v17_persistence.py 500
+v17_residual.py     contribution of each analyte to the 2015-16 -> 2017-18 change in BloodAge-EN, as measured and after bridging and published
+                    differences (results/v17_t_residual.csv)
+v17_fig_design.py   study design figure (main-text Figure 1)
+Also needs P_HSCRP and HSCRP_L in data/ (as listed in README); dl.py now fetches the 1999-2000 kidney questionnaire under its NCHS name KIQ (the earlier name KIQ_U does not exist for 1999-2000).
