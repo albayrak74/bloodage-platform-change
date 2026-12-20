@@ -13,6 +13,7 @@
 import pandas as pd, numpy as np, json, warnings, sys
 from scipy import stats
 from v5_core import *
+from rw import rw_pick
 warnings.filterwarnings('ignore'); rng = np.random.default_rng(1313)
 NB = int(sys.argv[1]) if len(sys.argv) > 1 else 500
 A = build_all().copy()
@@ -143,7 +144,7 @@ def stats_for(D, W, wcol=None):
 def psu_boot(D):
     idx = []
     for (k, s), g in D.groupby(['cycle', 'SDMVSTRA']):
-        psus = g.SDMVPSU.unique(); pick = rng.choice(psus, len(psus), replace=True)
+        psus = g.SDMVPSU.unique(); pick = rw_pick(rng, list(psus))
         for p in pick: idx.append(g.index[g.SDMVPSU.values == p])
     return D.loc[np.concatenate(idx)]
 out = {}
@@ -158,7 +159,8 @@ r0 = out['main_20-79'][0]; rows = []
 for key in r0:
     b = np.array([x[key] for x in BS]); rows.append(dict(estimate=key[0], measure=key[1], value=r0[key], lo=np.percentile(b, 2.5), hi=np.percentile(b, 97.5),
                                                        all_ages=out['all_ages'][0][key], weighted=out['weighted_20-79'][0][key]))
-R = pd.DataFrame(rows); R.to_csv('out/v13_t_measures.csv', index=False)
+R = pd.DataFrame(rows)
+if NB > 1: R.to_csv('out/v13_t_measures.csv', index=False)
 # ---- one-year bias for KDM (per analyte, % of the 2005-2010 median, adverse direction) ----
 MEDD = A[A.cycle.isin(list('DEF'))][MARK].median(); kb = []
 for c, (k, q, s) in KPAR.items():

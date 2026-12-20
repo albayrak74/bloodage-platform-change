@@ -1,3 +1,4 @@
+from rw import rw_pick
 # G5 v8: additional analyses requested at final review.
 #  (1) analytical bias that shifts PhenoAge (published coefficients; exactly linear in its inputs) by one year, next to BloodAge-EN
 #  (2) sensitivity of the main results to the derivation period: BloodAge-EN refitted in 2003-2010 only
@@ -84,7 +85,7 @@ for it in range(500):
     parts = []
     for k, strata in groups.items():
         for st, psus in strata.items():
-            for i in rng.integers(0, len(psus), len(psus)): parts.append(psus[i])
+            parts += rw_pick(rng, psus)
     Mb = cyc_means(pd.concat(parts, ignore_index=True), cols)
     for c in cols: j = joint(Mb[c]); BS[c].append((j[0], j[3]))
 M0 = cyc_means(TA, cols); out = []

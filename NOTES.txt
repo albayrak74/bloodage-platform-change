@@ -44,3 +44,18 @@ v13_oe_psu.py    design-based intervals for the 2-year O/E of BloodAge-EN in 201
 v13_helpers.py   NCHS 2017 bridging equations and published mean differences
 v13_fig5.py      Figure 5 (plotting code; reads results/v13_t_measures.csv)
 build_v4.py no longer imports pyreadstat (unused).
+
+v14 additions (December 2026):
+v14_consequences.py  classification, time trend and group differences across the documented changes (results/v14_t_consequences.csv)
+v14_trend.py         time trend 2005-2018 without and with level shifts, intervals across cycles (results/v14_t_trend.csv)
+v14_pooled.py        positive residual of a pooled 1999-2018 regression, by cycle (results/v14_t_pooled_residual.csv)
+v14_robust.py        alternative model designs (results/v14_t_robust*.csv, v14_coefficients.csv)
+v14_fig3.py          plotting code used by v16_fig1.py
+
+v16 additions and correction (December 2026):
+rw.py            rescaled bootstrap of primary sampling units (Rao and Wu); replaces the earlier n-of-n resampling, which understated the variance,
+                 in v8_extra.py, v13_measures.py, v13_oe_psu.py, v14_consequences.py, v14_pooled.py and v14_robust.py. Point estimates unchanged.
+v16_strength.py  same-person conversion between platforms, non-laboratory control, pooled associations with simulated exposures, group differences
+                 at both changes; exploratory, added after the main results (results/v16_t_strength.csv). Also needs BMX*, MCQ* files in data/.
+v16_fig1.py      Figure 1
+v13_measures.py writes its table only when run with more than one resample, because other scripts execute it for its functions.
