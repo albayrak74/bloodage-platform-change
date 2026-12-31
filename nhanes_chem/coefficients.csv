@@ -1,0 +1,22 @@
+variable,analyte,unit,eq2017_scale,eq2017_slope,eq2017_intercept,published_diff_pct,eq2021_slope,eq2021_intercept,adolescent_form,adolescent_step,adolescent_lo,adolescent_hi
+LBXSAL,Albumin,g/dL,linear,1.044,0.01128,,,,subtract,-0.25148,-0.2995,-0.2002
+LBXSCR,Creatinine,mg/dL,linear,1.051,-0.06945,,,,divide,1.01052,0.9828,1.044
+LBXSGL,Glucose,mg/dL,,,,2.4,1.034,0.8089,divide,1.00705,0.99,1.022
+LBXSAPSI,Alkaline phosphatase,U/L,log10,1.001,-0.04294,,1.106,-0.6745,divide,1.13388,1.088,1.186
+LBXSUA,Uric acid,mg/dL,linear,0.9323,0.2326,,,,subtract,-0.0391736,-0.1741,0.09078
+LBXSBU,Urea nitrogen,mg/dL,linear,1.001,0.4488,,0.9798,-0.09197,subtract,0.0904008,-0.493,0.7077
+LBXSTP,Total protein,g/dL,,,,0.4,,,subtract,-0.0316381,-0.129,0.05355
+LBXSCH,Cholesterol,mg/dL,linear,1.046,-2.203,,,,subtract,-1.13589,-4.972,3.277
+LBXSTR,Triglycerides,mg/dL,linear,0.9655,-7.02,,1.012,0.8567,divide,1.01293,0.9416,1.091
+LBXSGTSI,GGT,U/L,linear,0.8042,2.363,,1.059,-1.031,divide,0.993765,0.9334,1.05
+LBXSATSI,ALT,U/L,linear,1.013,2.688,,0.9663,1.477,divide,0.830146,0.7888,0.8661
+LBXSASSI,AST,U/L,linear,1.018,3.762,,,,divide,0.844045,0.8246,0.8646
+LBXSLDSI,LDH,U/L,linear,0.8568,2.062,,1.021,-2.513,divide,1.2149,1.178,1.256
+LBXSTB,Total bilirubin,mg/dL,,,,-3.2,0.9881,-0.01772,divide,0.810317,0.7425,0.882
+LBXSCA,Calcium,mg/dL,,,,-2.1,,,subtract,-0.0297867,-0.08586,0.02687
+LBXSPH,Phosphorus,mg/dL,,,,-1.8,,,subtract,-0.0963529,-0.1696,-0.02635
+LBXSNASI,Sodium,mmol/L,,,,0.8,1.432,-60.07,subtract,1.35744,0.5291,2.284
+LBXSKSI,Potassium,mmol/L,,,,-1.4,1.083,-0.2283,subtract,0.137486,0.0644,0.2191
+LBXSCLSI,Chloride,mmol/L,,,,-1.4,1.088,-9.942,subtract,-2.54854,-3.272,-1.775
+LBXSC3SI,Bicarbonate,mmol/L,,,,1.7,0.9788,-1.341,subtract,0.922726,0.4522,1.414
+LBXSIR,Iron,ug/dL,linear,0.9776,-4.494,,1.008,1.693,subtract,10.0071,5.164,14.68
