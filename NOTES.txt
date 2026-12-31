@@ -68,3 +68,30 @@ v17_residual.py     contribution of each analyte to the 2015-16 -> 2017-18 chang
                     differences (results/v17_t_residual.csv)
 v17_fig_design.py   study design figure (main-text Figure 1)
 Also needs P_HSCRP and HSCRP_L in data/ (as listed in README); dl.py now fetches the 1999-2000 kidney questionnaire under its NCHS name KIQ (the earlier name KIQ_U does not exist for 1999-2000).
+
+v18 additions (December 2026):
+v18_adolescent.py       change of the chemistry and CBC analytes in adolescents (12-19 years) as a measurement control, compared with adults, at every
+                        boundary between cycles (results/v18_t_adolescent.csv, v18_means_*.csv). Run: python v18_adolescent.py 1000
+v18_split_vs_survey.py  steps implied by the NCHS split samples compared with the survey (results/v18_t_split_vs_survey*.csv)
+v18_correction.py       corrections C1-C4 tested in 2017-2018 and 2021-2023; adolescent factors (results/v18_t_correction.csv, v18_t_factors.csv). Run: python v18_correction.py 500
+v18_robust.py           full published set (C5), reference period 2013-2016, gradient-boosted model (results/v18_t_robust.csv); superseded by v19_robust.py
+v18_upgrade2021.py      observed and predicted change at the 2021 upgrade in adults and adolescents (results/v18_t_upgrade2021.csv)
+v18_fig3.py             earlier version of Figure 3
+build_names.py          file-name helpers of build_v4.py
+
+v19 additions (December 2026), added after the results of v18 were known:
+v19_scores.py     anion gap, albumin-adjusted calcium, FIB-4 and eGFR; steps by age and concentration; within-cycle standardization (results/v19_t_scores.csv)
+v19_combined.py   correction C7: inverse 2021 equations except those for electrolytes, then C4; chosen after the 2021-2023 results were known (results/v19_t_combined.csv)
+v19_robust.py     v18_robust.py with C7 (results/v19_t_robust.csv)
+v19_ag_series.py  mean anion gap by cycle in adults and adolescents (results/v19_ag_series.csv)
+v19_fig3.py       earlier version of Figure 3
+
+v20 additions (December 2026):
+v20_fig3.py       Figure 3 (the line for the change from Hitachi to Beckman lies within 2001-2002)
+nhanes_chem/      correction tool in Python and R with coefficients, example and tests (see nhanes_chem/README.md)
+check/            recalculation of the v19 results from the raw files with separate code and jackknife intervals; run from inside check/:
+                  python independent_check.py; python compare.py; python kdm_check.py. The fitted models are read from the repository, not refitted.
+                  comparison.csv lists both sets of results.
+Codes in the result files: C1 NCHS equations; C2 C1 + published mean differences; C3 adolescent factors for all 21 analytes; C4 C1 + adolescent factors for the
+other nine; C5 inverse 2021 equations, then C2; C6 inverse 2021 equations, then C1; C7 see v19_combined.py.
+The scripts v18_* and v19_* write to out/; v18_fig3.py, v19_fig3.py and v20_fig3.py read from out/.
