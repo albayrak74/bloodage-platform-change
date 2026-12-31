@@ -1,0 +1,333 @@
+part,stat,added,algorithm,fitted_on,model,value,lo,hi
+chemistry 2017,difference,none,as measured,-,EN,4.8866346816429225,4.245729379583527,5.427983843969561
+chemistry 2017,difference,none,as measured,-,GB,3.4437306777209784,2.814696749162365,4.028941944235468
+chemistry 2017,difference,none,shift,target group (adults),EN,-0.4377471902547203,-0.7574941632449154,-0.1370198555268892
+chemistry 2017,difference,none,shift,target group (adults),GB,0.7120754563909202,0.09525295919704375,1.1157967216492641
+chemistry 2017,difference,none,mean+SD,target group (adults),EN,-0.4357127304721691,-0.7558006509329188,-0.13517232515360258
+chemistry 2017,difference,none,mean+SD,target group (adults),GB,0.3542036966719948,-0.09110000696763176,0.726029867905479
+chemistry 2017,difference,none,quantile,target group (adults),EN,-0.347449964917262,-0.8110585768440868,-0.09753648552090281
+chemistry 2017,difference,none,quantile,target group (adults),GB,0.5079195879054694,-0.09185154952521728,0.7589318629587269
+chemistry 2017,difference,none,CORAL,target group (adults),EN,-0.43129540253417575,-0.7512480591504993,-0.13125158493430888
+chemistry 2017,difference,none,CORAL,target group (adults),GB,0.2846126437521832,-0.0614120212563396,0.6246896811197368
+chemistry 2017,difference,none,ComBat,target group (adults),EN,-0.2561941805811938,-0.7679821032373836,0.14575868049039814
+chemistry 2017,difference,none,ComBat,target group (adults),GB,0.27840884502100494,-0.17300678427495395,0.8233557533439544
+chemistry 2017,difference,none,shift,reference group (adolescents),EN,-0.45193023395925724,-1.232357916379612,0.25400579109179017
+chemistry 2017,difference,none,shift,reference group (adolescents),GB,0.5921115631097535,-0.11339761147204043,1.2594437948511108
+chemistry 2017,difference,none,mean+SD,reference group (adolescents),EN,0.17171821884826932,-0.7991015476673495,1.0122093626397786
+chemistry 2017,difference,none,mean+SD,reference group (adolescents),GB,0.6750170817946639,-0.10927899835547857,1.481492728437404
+chemistry 2017,difference,none,quantile,reference group (adolescents),EN,-0.05075503634726519,-0.8870089043340157,0.9003410354649602
+chemistry 2017,difference,none,quantile,reference group (adolescents),GB,0.6026288133408784,-0.0584655062931164,1.4654852831799519
+chemistry 2017,difference,none,CORAL,reference group (adolescents),EN,-0.12191823434592453,-1.342943332224357,0.9885344274511612
+chemistry 2017,difference,none,CORAL,reference group (adolescents),GB,0.6892413734543652,-0.02786726925062016,1.6528999152407111
+chemistry 2017,difference,none,ComBat,reference group (adolescents),EN,0.06545879423463696,-0.9408600422678062,0.8788109452042776
+chemistry 2017,difference,none,ComBat,reference group (adolescents),GB,0.42144812559074296,-0.3356469506542632,1.2761765225982646
+chemistry 2017,difference,none,equations + shift,reference group (adolescents),EN,0.4056142654778202,-0.23936484678821077,0.9999262303080799
+chemistry 2017,difference,none,equations + shift,reference group (adolescents),GB,0.6471778444775609,-0.002802040213842882,1.287066631594107
+chemistry 2017,difference,"albumin, adults only",as measured,-,EN,5.887737801454383,5.246832499394991,6.429086963781025
+chemistry 2017,kept,"albumin, adults only",as measured,-,EN,1.0011031198114608,1.0011031198114582,1.0011031198114662
+chemistry 2017,difference,"albumin, adults only",as measured,-,GB,4.512439985009053,3.838087499003996,5.132868712531451
+chemistry 2017,kept,"albumin, adults only",as measured,-,GB,1.0687093072880742,1.0130680544355495,1.127671387517074
+chemistry 2017,difference,"albumin, adults only",shift,target group (adults),EN,-0.437747190254715,-0.7574941632449121,-0.1370198555268905
+chemistry 2017,kept,"albumin, adults only",shift,target group (adults),EN,5.329070518200751e-15,-1.0025313912365162e-14,6.439293542825908e-15
+chemistry 2017,difference,"albumin, adults only",shift,target group (adults),GB,0.7120754563909202,0.09525295919704375,1.1157967216492641
+chemistry 2017,kept,"albumin, adults only",shift,target group (adults),GB,0.0,0.0,0.0
+chemistry 2017,difference,"albumin, adults only",mean+SD,target group (adults),EN,-0.43571273047216774,-0.7558006509329187,-0.13517232515360222
+chemistry 2017,kept,"albumin, adults only",mean+SD,target group (adults),EN,1.3322676295501878e-15,-6.8944849829222215e-15,6.777911565336576e-15
+chemistry 2017,difference,"albumin, adults only",mean+SD,target group (adults),GB,0.3542036966719948,-0.09110000696763176,0.726029867905479
+chemistry 2017,kept,"albumin, adults only",mean+SD,target group (adults),GB,0.0,0.0,0.0
+chemistry 2017,difference,"albumin, adults only",quantile,target group (adults),EN,-0.3474499649172613,-0.8110585768440863,-0.09753648552090242
+chemistry 2017,kept,"albumin, adults only",quantile,target group (adults),EN,6.661338147750939e-16,-1.6708856520608603e-15,1.892930256985887e-15
+chemistry 2017,difference,"albumin, adults only",quantile,target group (adults),GB,0.5079195879054694,-0.09185154952521728,0.7589318629587269
+chemistry 2017,kept,"albumin, adults only",quantile,target group (adults),GB,0.0,0.0,0.0
+chemistry 2017,difference,"albumin, adults only",CORAL,target group (adults),EN,-0.4312954025341451,-0.7512480591504942,-0.1312515849343667
+chemistry 2017,kept,"albumin, adults only",CORAL,target group (adults),EN,3.064215547965432e-14,-7.619460618002449e-14,8.027467579552194e-14
+chemistry 2017,difference,"albumin, adults only",CORAL,target group (adults),GB,0.2846126437521832,-0.0614120212563396,0.6246896811197368
+chemistry 2017,kept,"albumin, adults only",CORAL,target group (adults),GB,0.0,0.0,0.0
+chemistry 2017,difference,"albumin, adults only",ComBat,target group (adults),EN,-0.2561503661070925,-0.7679854912908474,0.14579785134629983
+chemistry 2017,kept,"albumin, adults only",ComBat,target group (adults),EN,4.3814474101289136e-05,-2.3071559289022935e-05,7.52824652467815e-05
+chemistry 2017,difference,"albumin, adults only",ComBat,target group (adults),GB,0.27840884502100494,-0.17300678427495395,0.8233557533439544
+chemistry 2017,kept,"albumin, adults only",ComBat,target group (adults),GB,0.0,-0.000716662210736629,0.00041127498254898005
+chemistry 2017,difference,"albumin, adults only",shift,reference group (adolescents),EN,0.5491728858522056,-0.23125479656814948,1.2551089109032527
+chemistry 2017,kept,"albumin, adults only",shift,reference group (adolescents),EN,1.0011031198114628,1.001103119811459,1.0011031198114635
+chemistry 2017,difference,"albumin, adults only",shift,reference group (adolescents),GB,0.9945743153161786,0.31075205983267284,1.7180240485806746
+chemistry 2017,kept,"albumin, adults only",shift,reference group (adolescents),GB,0.402462752206425,0.3736425469117883,0.8436972719042606
+chemistry 2017,difference,"albumin, adults only",mean+SD,reference group (adolescents),EN,1.2357332386485056,0.23365314250301267,2.1063807641031613
+chemistry 2017,kept,"albumin, adults only",mean+SD,reference group (adolescents),EN,1.064015019800236,0.9877134550066267,1.1550833534275176
+chemistry 2017,difference,"albumin, adults only",mean+SD,reference group (adolescents),GB,1.3026632164391003,0.38345265200306694,2.074199264513446
+chemistry 2017,kept,"albumin, adults only",mean+SD,reference group (adolescents),GB,0.6276461346444364,0.38495258737457405,0.6777632130660102
+chemistry 2017,difference,"albumin, adults only",quantile,reference group (adolescents),EN,0.94397430440215,0.11521810772674823,1.9863116211729148
+chemistry 2017,kept,"albumin, adults only",quantile,reference group (adolescents),EN,0.9947293407494152,0.9242692183240808,1.142950233527929
+chemistry 2017,difference,"albumin, adults only",quantile,reference group (adolescents),GB,1.0026911715608833,0.3854398000870218,1.98667568149415
+chemistry 2017,kept,"albumin, adults only",quantile,reference group (adolescents),GB,0.4000623582200049,0.3663715647565981,0.7073331503312033
+chemistry 2017,difference,"albumin, adults only",CORAL,reference group (adolescents),EN,0.814205724245081,-0.46282872134124775,1.9373573470180745
+chemistry 2017,kept,"albumin, adults only",CORAL,reference group (adolescents),EN,0.9361239585910055,0.8362651463347657,1.0557849192528057
+chemistry 2017,difference,"albumin, adults only",CORAL,reference group (adolescents),GB,1.1834524699942648,0.4291086197767761,2.2360503253764543
+chemistry 2017,kept,"albumin, adults only",CORAL,reference group (adolescents),GB,0.4942110965398996,0.3607124309571294,0.6160689528002999
+chemistry 2017,difference,"albumin, adults only",ComBat,reference group (adolescents),EN,1.0834662709337377,0.034131281228376595,1.9290195974690953
+chemistry 2017,kept,"albumin, adults only",ComBat,reference group (adolescents),EN,1.018007476699101,0.9465290073105673,1.1022651264273702
+chemistry 2017,difference,"albumin, adults only",ComBat,reference group (adolescents),GB,0.8170092818072803,0.1587470574785313,1.788866380564888
+chemistry 2017,kept,"albumin, adults only",ComBat,reference group (adolescents),GB,0.3955611562165373,0.37422146476260904,0.7607793448693755
+chemistry 2017,difference,"albumin, adults only",equations + shift,reference group (adolescents),EN,1.4507659225609864,0.8057868102949559,2.0450778873912467
+chemistry 2017,kept,"albumin, adults only",equations + shift,reference group (adolescents),EN,1.0451516570831663,1.045151657083166,1.0451516570831674
+chemistry 2017,difference,"albumin, adults only",equations + shift,reference group (adolescents),GB,1.2377286968107697,0.574354657845686,1.894620804606468
+chemistry 2017,kept,"albumin, adults only",equations + shift,reference group (adolescents),GB,0.5905508523332088,0.5521787566490192,0.621855665595597
+chemistry 2017,difference,"albumin, both groups",as measured,-,EN,5.887737801454383,5.246832499394991,6.429086963781025
+chemistry 2017,kept,"albumin, both groups",as measured,-,EN,1.0011031198114608,1.0011031198114582,1.0011031198114662
+chemistry 2017,difference,"albumin, both groups",as measured,-,GB,4.512439985009053,3.838087499003996,5.132868712531451
+chemistry 2017,kept,"albumin, both groups",as measured,-,GB,1.0687093072880742,1.0130680544355495,1.127671387517074
+chemistry 2017,difference,"albumin, both groups",shift,target group (adults),EN,-0.437747190254715,-0.7574941632449121,-0.1370198555268905
+chemistry 2017,kept,"albumin, both groups",shift,target group (adults),EN,5.329070518200751e-15,-1.0025313912365162e-14,6.439293542825908e-15
+chemistry 2017,difference,"albumin, both groups",shift,target group (adults),GB,0.7120754563909202,0.09525295919704375,1.1157967216492641
+chemistry 2017,kept,"albumin, both groups",shift,target group (adults),GB,0.0,0.0,0.0
+chemistry 2017,difference,"albumin, both groups",mean+SD,target group (adults),EN,-0.43571273047216774,-0.7558006509329187,-0.13517232515360222
+chemistry 2017,kept,"albumin, both groups",mean+SD,target group (adults),EN,1.3322676295501878e-15,-6.8944849829222215e-15,6.777911565336576e-15
+chemistry 2017,difference,"albumin, both groups",mean+SD,target group (adults),GB,0.3542036966719948,-0.09110000696763176,0.726029867905479
+chemistry 2017,kept,"albumin, both groups",mean+SD,target group (adults),GB,0.0,0.0,0.0
+chemistry 2017,difference,"albumin, both groups",quantile,target group (adults),EN,-0.3474499649172613,-0.8110585768440863,-0.09753648552090242
+chemistry 2017,kept,"albumin, both groups",quantile,target group (adults),EN,6.661338147750939e-16,-1.6708856520608603e-15,1.892930256985887e-15
+chemistry 2017,difference,"albumin, both groups",quantile,target group (adults),GB,0.5079195879054694,-0.09185154952521728,0.7589318629587269
+chemistry 2017,kept,"albumin, both groups",quantile,target group (adults),GB,0.0,0.0,0.0
+chemistry 2017,difference,"albumin, both groups",CORAL,target group (adults),EN,-0.4312954025341451,-0.7512480591504942,-0.1312515849343667
+chemistry 2017,kept,"albumin, both groups",CORAL,target group (adults),EN,3.064215547965432e-14,-7.619460618002449e-14,8.027467579552194e-14
+chemistry 2017,difference,"albumin, both groups",CORAL,target group (adults),GB,0.2846126437521832,-0.0614120212563396,0.6246896811197368
+chemistry 2017,kept,"albumin, both groups",CORAL,target group (adults),GB,0.0,0.0,0.0
+chemistry 2017,difference,"albumin, both groups",ComBat,target group (adults),EN,-0.2561503661070925,-0.7679854912908474,0.14579785134629983
+chemistry 2017,kept,"albumin, both groups",ComBat,target group (adults),EN,4.3814474101289136e-05,-2.3071559289022935e-05,7.52824652467815e-05
+chemistry 2017,difference,"albumin, both groups",ComBat,target group (adults),GB,0.27840884502100494,-0.17300678427495395,0.8233557533439544
+chemistry 2017,kept,"albumin, both groups",ComBat,target group (adults),GB,0.0,-0.000716662210736629,0.00041127498254898005
+chemistry 2017,difference,"albumin, both groups",shift,reference group (adolescents),EN,-0.4519302339592657,-1.23235791637961,0.2540057910917891
+chemistry 2017,kept,"albumin, both groups",shift,reference group (adolescents),EN,-8.43769498715119e-15,-1.0891287871572785e-14,6.661338147750939e-15
+chemistry 2017,difference,"albumin, both groups",shift,reference group (adolescents),GB,0.5921115631097535,-0.11339761147204043,1.2594437948511108
+chemistry 2017,kept,"albumin, both groups",shift,reference group (adolescents),GB,0.0,0.0,0.0
+chemistry 2017,difference,"albumin, both groups",mean+SD,reference group (adolescents),EN,0.17171821884825933,-0.7991015476673508,1.0122093626397781
+chemistry 2017,kept,"albumin, both groups",mean+SD,reference group (adolescents),EN,-9.992007221626409e-15,-9.828249325494199e-15,7.771561172376096e-15
+chemistry 2017,difference,"albumin, both groups",mean+SD,reference group (adolescents),GB,0.6750170817946639,-0.10927899835547857,1.481492728437404
+chemistry 2017,kept,"albumin, both groups",mean+SD,reference group (adolescents),GB,0.0,0.0,0.0
+chemistry 2017,difference,"albumin, both groups",quantile,reference group (adolescents),EN,-0.050755036347266524,-0.8870089043340161,0.9003410354649602
+chemistry 2017,kept,"albumin, both groups",quantile,reference group (adolescents),EN,-1.3322676295501878e-15,-1.7763568394002505e-15,2.220446049250313e-15
+chemistry 2017,difference,"albumin, both groups",quantile,reference group (adolescents),GB,0.6026288133408784,-0.0584655062931164,1.4654852831799519
+chemistry 2017,kept,"albumin, both groups",quantile,reference group (adolescents),GB,0.0,0.0,0.0
+chemistry 2017,difference,"albumin, both groups",CORAL,reference group (adolescents),EN,-0.12191823435025673,-1.3429433322288271,0.9885344274485213
+chemistry 2017,kept,"albumin, both groups",CORAL,reference group (adolescents),EN,-4.332201264389823e-12,-8.2518464283865e-12,7.07368608132696e-12
+chemistry 2017,difference,"albumin, both groups",CORAL,reference group (adolescents),GB,0.6892413734543652,-0.02786726925062016,1.6528999152407111
+chemistry 2017,kept,"albumin, both groups",CORAL,reference group (adolescents),GB,0.0,0.0,0.0
+chemistry 2017,difference,"albumin, both groups",ComBat,reference group (adolescents),EN,0.0657970297349757,-0.9409152018490842,0.8792155356595048
+chemistry 2017,kept,"albumin, both groups",ComBat,reference group (adolescents),EN,0.00033823550033873495,-8.431147389723614e-05,0.0004862828116084537
+chemistry 2017,difference,"albumin, both groups",ComBat,reference group (adolescents),GB,0.42144812559074296,-0.3356469506542632,1.2761765225982646
+chemistry 2017,kept,"albumin, both groups",ComBat,reference group (adolescents),GB,0.0,-0.004739070154528589,0.0019929488941398785
+chemistry 2017,difference,"albumin, both groups",equations + shift,reference group (adolescents),EN,1.4507659225609864,0.8057868102949559,2.0450778873912467
+chemistry 2017,kept,"albumin, both groups",equations + shift,reference group (adolescents),EN,1.0451516570831663,1.045151657083166,1.0451516570831674
+chemistry 2017,difference,"albumin, both groups",equations + shift,reference group (adolescents),GB,1.2377286968107697,0.574354657845686,1.894620804606468
+chemistry 2017,kept,"albumin, both groups",equations + shift,reference group (adolescents),GB,0.5905508523332088,0.5521787566490192,0.621855665595597
+chemistry 2017,difference,"albumin, adolescents only",as measured,-,EN,4.8866346816429225,4.245729379583527,5.427983843969561
+chemistry 2017,kept,"albumin, adolescents only",as measured,-,EN,0.0,0.0,0.0
+chemistry 2017,difference,"albumin, adolescents only",as measured,-,GB,3.4437306777209784,2.814696749162365,4.028941944235468
+chemistry 2017,kept,"albumin, adolescents only",as measured,-,GB,0.0,0.0,0.0
+chemistry 2017,difference,"albumin, adolescents only",shift,target group (adults),EN,-0.4377471902547203,-0.7574941632449154,-0.1370198555268892
+chemistry 2017,kept,"albumin, adolescents only",shift,target group (adults),EN,0.0,0.0,0.0
+chemistry 2017,difference,"albumin, adolescents only",shift,target group (adults),GB,0.7120754563909202,0.09525295919704375,1.1157967216492641
+chemistry 2017,kept,"albumin, adolescents only",shift,target group (adults),GB,0.0,0.0,0.0
+chemistry 2017,difference,"albumin, adolescents only",mean+SD,target group (adults),EN,-0.4357127304721691,-0.7558006509329188,-0.13517232515360258
+chemistry 2017,kept,"albumin, adolescents only",mean+SD,target group (adults),EN,0.0,0.0,0.0
+chemistry 2017,difference,"albumin, adolescents only",mean+SD,target group (adults),GB,0.3542036966719948,-0.09110000696763176,0.726029867905479
+chemistry 2017,kept,"albumin, adolescents only",mean+SD,target group (adults),GB,0.0,0.0,0.0
+chemistry 2017,difference,"albumin, adolescents only",quantile,target group (adults),EN,-0.347449964917262,-0.8110585768440868,-0.09753648552090281
+chemistry 2017,kept,"albumin, adolescents only",quantile,target group (adults),EN,0.0,0.0,0.0
+chemistry 2017,difference,"albumin, adolescents only",quantile,target group (adults),GB,0.5079195879054694,-0.09185154952521728,0.7589318629587269
+chemistry 2017,kept,"albumin, adolescents only",quantile,target group (adults),GB,0.0,0.0,0.0
+chemistry 2017,difference,"albumin, adolescents only",CORAL,target group (adults),EN,-0.43129540253417575,-0.7512480591504993,-0.13125158493430888
+chemistry 2017,kept,"albumin, adolescents only",CORAL,target group (adults),EN,0.0,0.0,0.0
+chemistry 2017,difference,"albumin, adolescents only",CORAL,target group (adults),GB,0.2846126437521832,-0.0614120212563396,0.6246896811197368
+chemistry 2017,kept,"albumin, adolescents only",CORAL,target group (adults),GB,0.0,0.0,0.0
+chemistry 2017,difference,"albumin, adolescents only",ComBat,target group (adults),EN,-0.2561941805811938,-0.7679821032373836,0.14575868049039814
+chemistry 2017,kept,"albumin, adolescents only",ComBat,target group (adults),EN,0.0,0.0,0.0
+chemistry 2017,difference,"albumin, adolescents only",ComBat,target group (adults),GB,0.27840884502100494,-0.17300678427495395,0.8233557533439544
+chemistry 2017,kept,"albumin, adolescents only",ComBat,target group (adults),GB,0.0,0.0,0.0
+chemistry 2017,difference,"albumin, adolescents only",shift,reference group (adolescents),EN,-1.4530333537707278,-2.2334610361910725,-0.7470973287196746
+chemistry 2017,kept,"albumin, adolescents only",shift,reference group (adolescents),EN,-1.0011031198114706,-1.0011031198114717,-1.0011031198114553
+chemistry 2017,difference,"albumin, adolescents only",shift,reference group (adolescents),GB,0.2574031036209874,-0.45450672389707253,0.8568253444609683
+chemistry 2017,kept,"albumin, adolescents only",shift,reference group (adolescents),GB,-0.33470845948876615,-0.7019729128902688,-0.29997024926300603
+chemistry 2017,difference,"albumin, adolescents only",mean+SD,reference group (adolescents),EN,-0.8922968009519772,-1.8327293916994025,-0.09073074402421216
+chemistry 2017,kept,"albumin, adolescents only",mean+SD,reference group (adolescents),EN,-1.0640150198002465,-1.1550833534275171,-0.9877134550066311
+chemistry 2017,difference,"albumin, adolescents only",mean+SD,reference group (adolescents),GB,0.3249662096143737,-0.5004683094718148,1.0798926761442367
+chemistry 2017,kept,"albumin, adolescents only",mean+SD,reference group (adolescents),GB,-0.3500508721802902,-0.6069833772590618,-0.3181330227556426
+chemistry 2017,difference,"albumin, adolescents only",quantile,reference group (adolescents),EN,-1.0902821754603615,-1.926431978751049,-0.1873351726502212
+chemistry 2017,kept,"albumin, adolescents only",quantile,reference group (adolescents),EN,-1.0395271391130962,-1.1411389260527651,-0.9549672595992843
+chemistry 2017,difference,"albumin, adolescents only",quantile,reference group (adolescents),GB,0.2705180498860713,-0.4360723936558516,0.9970195628985976
+chemistry 2017,kept,"albumin, adolescents only",quantile,reference group (adolescents),GB,-0.33211076345480706,-0.6059978929773685,-0.3101421106285362
+chemistry 2017,difference,"albumin, adolescents only",CORAL,reference group (adolescents),EN,-1.0580421929424983,-2.27464329090843,-0.00964840699170372
+chemistry 2017,kept,"albumin, adolescents only",CORAL,reference group (adolescents),EN,-0.9361239585965738,-1.0557849192520985,-0.836265146336358
+chemistry 2017,difference,"albumin, adolescents only",CORAL,reference group (adolescents),GB,0.2994952304059524,-0.3442397362400068,1.1731393327719641
+chemistry 2017,kept,"albumin, adolescents only",CORAL,reference group (adolescents),GB,-0.3897461430484128,-0.5174151892102886,-0.29729104543772605
+chemistry 2017,difference,"albumin, adolescents only",ComBat,reference group (adolescents),EN,-0.9522074338112596,-1.9280804911369638,-0.16830569711948687
+chemistry 2017,kept,"albumin, adolescents only",ComBat,reference group (adolescents),EN,-1.0176662280458966,-1.1019677328465698,-0.9463009223377224
+chemistry 2017,difference,"albumin, adolescents only",ComBat,reference group (adolescents),GB,0.09317630743401395,-0.693536005871977,0.8604715358668343
+chemistry 2017,kept,"albumin, adolescents only",ComBat,reference group (adolescents),GB,-0.328271818156729,-0.6329854735962209,-0.30970945523756865
+chemistry 2017,difference,"albumin, adolescents only",equations + shift,reference group (adolescents),EN,0.4056142654778202,-0.23936484678821077,0.9999262303080799
+chemistry 2017,kept,"albumin, adolescents only",equations + shift,reference group (adolescents),EN,0.0,0.0,0.0
+chemistry 2017,difference,"albumin, adolescents only",equations + shift,reference group (adolescents),GB,0.6471778444775609,-0.002802040213842882,1.287066631594107
+chemistry 2017,kept,"albumin, adolescents only",equations + shift,reference group (adolescents),GB,0.0,0.0,0.0
+chemistry 2017,difference,"21 analytes, adults only",as measured,-,EN,5.43156582354273,4.790660521483336,5.972914985869371
+chemistry 2017,kept,"21 analytes, adults only",as measured,-,EN,0.5449311418998075,0.544931141899804,0.5449311418998128
+chemistry 2017,difference,"21 analytes, adults only",as measured,-,GB,4.1887894653081545,3.534265682756638,4.783439970220123
+chemistry 2017,kept,"21 analytes, adults only",as measured,-,GB,0.7450587875871761,0.7026220823904795,0.7896457897384916
+chemistry 2017,difference,"21 analytes, adults only",shift,target group (adults),EN,-0.43774719025473097,-0.757494163244915,-0.1370198555268767
+chemistry 2017,kept,"21 analytes, adults only",shift,target group (adults),EN,-1.0658141036401503e-14,-2.846611835138901e-14,2.6995072843760666e-14
+chemistry 2017,difference,"21 analytes, adults only",shift,target group (adults),GB,0.7120754563909202,0.09525295919704375,1.1157967216492641
+chemistry 2017,kept,"21 analytes, adults only",shift,target group (adults),GB,0.0,0.0,0.0
+chemistry 2017,difference,"21 analytes, adults only",mean+SD,target group (adults),EN,-0.4357127304721815,-0.7558006509329191,-0.1351723251535902
+chemistry 2017,kept,"21 analytes, adults only",mean+SD,target group (adults),EN,-1.2434497875801753e-14,-1.8568480086855743e-14,1.610378497218789e-14
+chemistry 2017,difference,"21 analytes, adults only",mean+SD,target group (adults),GB,0.3542036966719948,-0.09110000696763176,0.726029867905479
+chemistry 2017,kept,"21 analytes, adults only",mean+SD,target group (adults),GB,0.0,0.0,0.0
+chemistry 2017,difference,"21 analytes, adults only",quantile,target group (adults),EN,-0.34768364539990326,-0.811135756093069,-0.09749834689884765
+chemistry 2017,kept,"21 analytes, adults only",quantile,target group (adults),EN,-0.00023368048264127417,-0.000553354155893293,0.00017637808470334344
+chemistry 2017,difference,"21 analytes, adults only",quantile,target group (adults),GB,0.5079195879054694,-0.09185154952521728,0.7597321362501416
+chemistry 2017,kept,"21 analytes, adults only",quantile,target group (adults),GB,0.0,-0.0016774894951929297,0.0015948427449913533
+chemistry 2017,difference,"21 analytes, adults only",CORAL,target group (adults),EN,-0.4312954025341198,-0.7512480591505333,-0.13125158493436834
+chemistry 2017,kept,"21 analytes, adults only",CORAL,target group (adults),EN,5.595524044110789e-14,-8.497091918968636e-14,9.288125824014054e-14
+chemistry 2017,difference,"21 analytes, adults only",CORAL,target group (adults),GB,0.2846126437521832,-0.0614120212563396,0.6246896811197368
+chemistry 2017,kept,"21 analytes, adults only",CORAL,target group (adults),GB,0.0,0.0,0.0
+chemistry 2017,difference,"21 analytes, adults only",ComBat,target group (adults),EN,-0.2562379346853656,-0.7680318264451351,0.14576986458806834
+chemistry 2017,kept,"21 analytes, adults only",ComBat,target group (adults),EN,-4.3754104171789265e-05,-5.7628472535675714e-05,1.6554060502405035e-05
+chemistry 2017,difference,"21 analytes, adults only",ComBat,target group (adults),GB,0.27840884502100494,-0.17300678427495395,0.8233557533439544
+chemistry 2017,kept,"21 analytes, adults only",ComBat,target group (adults),GB,0.0,-0.00021822411071816813,0.00042833850894847755
+chemistry 2017,difference,"21 analytes, adults only",shift,reference group (adolescents),EN,0.09300090794053761,-0.6874267744798114,0.798936932991583
+chemistry 2017,kept,"21 analytes, adults only",shift,reference group (adolescents),EN,0.5449311418997949,0.5449311418997911,0.5449311418998272
+chemistry 2017,difference,"21 analytes, adults only",shift,reference group (adolescents),GB,0.6713291688751042,0.029891195960089188,1.3956618049215015
+chemistry 2017,kept,"21 analytes, adults only",shift,reference group (adolescents),GB,0.07921760576535064,0.023836822327054464,0.5379718444542276
+chemistry 2017,difference,"21 analytes, adults only",mean+SD,reference group (adolescents),EN,0.7409868074245425,-0.2428684819643581,1.5996925832628601
+chemistry 2017,kept,"21 analytes, adults only",mean+SD,reference group (adolescents),EN,0.5692685885762732,0.5338151919098845,0.6162825126350933
+chemistry 2017,difference,"21 analytes, adults only",mean+SD,reference group (adolescents),GB,0.8940110019641239,0.08378856223288393,1.7091951245269907
+chemistry 2017,kept,"21 analytes, adults only",mean+SD,reference group (adolescents),GB,0.21899392016945995,0.011381746618577186,0.3798806069963903
+chemistry 2017,difference,"21 analytes, adults only",quantile,reference group (adolescents),EN,0.8077766415611711,-0.06126176698103705,1.7081773151656479
+chemistry 2017,kept,"21 analytes, adults only",quantile,reference group (adolescents),EN,0.8585316779084363,0.6452869889914723,0.9687524420492414
+chemistry 2017,difference,"21 analytes, adults only",quantile,reference group (adolescents),GB,0.8041696012274997,0.2050460081808458,1.781581321283759
+chemistry 2017,kept,"21 analytes, adults only",quantile,reference group (adolescents),GB,0.20154078788662133,0.0693432427301568,0.5247023752177556
+chemistry 2017,difference,"21 analytes, adults only",CORAL,reference group (adolescents),EN,0.4398148348056161,-0.8112209673660848,1.586779334189319
+chemistry 2017,kept,"21 analytes, adults only",CORAL,reference group (adolescents),EN,0.5617330691515406,0.4706256123784904,0.6779351246067674
+chemistry 2017,difference,"21 analytes, adults only",CORAL,reference group (adolescents),GB,0.917856894902279,0.17250023340481338,1.9095389186388279
+chemistry 2017,kept,"21 analytes, adults only",CORAL,reference group (adolescents),GB,0.22861552144791375,0.14400046113957873,0.31228916391660044
+chemistry 2017,difference,"21 analytes, adults only",ComBat,reference group (adolescents),EN,0.6113473781052743,-0.3988527475825723,1.4320026520599818
+chemistry 2017,kept,"21 analytes, adults only",ComBat,reference group (adolescents),EN,0.5458885838706373,0.5122511652543694,0.5905488813752747
+chemistry 2017,difference,"21 analytes, adults only",ComBat,reference group (adolescents),GB,0.5641220431802054,-0.15451879113620795,1.4873078320354298
+chemistry 2017,kept,"21 analytes, adults only",ComBat,reference group (adolescents),GB,0.14267391758946246,-0.008519294166736024,0.47468795265047387
+chemistry 2017,difference,"21 analytes, adults only",equations + shift,reference group (adolescents),EN,0.9445926351268036,0.29968304797188106,1.5388301001187046
+chemistry 2017,kept,"21 analytes, adults only",equations + shift,reference group (adolescents),EN,0.5389783696489834,0.5387826494368282,0.5391737237143934
+chemistry 2017,difference,"21 analytes, adults only",equations + shift,reference group (adolescents),GB,0.9343847123158326,0.27671109836476476,1.565768298134118
+chemistry 2017,kept,"21 analytes, adults only",equations + shift,reference group (adolescents),GB,0.28720686783827176,0.20821245755209983,0.35389080491804686
+chemistry 2017,kept,"albumin, adults only",benchmark,-,EN,1.001103119811463,1.0011031198114624,1.0011031198114635
+chemistry 2017,kept,"albumin, adults only",benchmark,-,GB,0.7464342906420853,0.7137257073532532,0.7924640401644882
+chemistry 2017,kept,"albumin, both groups",benchmark,-,EN,1.001103119811463,1.0011031198114624,1.0011031198114635
+chemistry 2017,kept,"albumin, both groups",benchmark,-,GB,0.7464342906420853,0.7137257073532532,0.7924640401644882
+chemistry 2017,kept,"21 analytes, adults only",benchmark,-,EN,0.5449311418998095,0.5449311418998088,0.54493114189981
+chemistry 2017,kept,"21 analytes, adults only",benchmark,-,GB,0.45825404724497076,0.4254259812088025,0.5001811778946831
+CBC 2012,difference,none,as measured,-,EN,1.5607529610168729,1.0102376690027783,2.138789614186378
+CBC 2012,difference,none,as measured,-,GB,2.3927634440250927,1.8842437459742958,2.959745166270692
+CBC 2012,difference,none,shift,target group (adults),EN,0.46688477966764985,0.009528534538941192,0.9085977996547883
+CBC 2012,difference,none,shift,target group (adults),GB,0.1436540457269757,-0.298342080436168,0.7897923376891338
+CBC 2012,difference,none,mean+SD,target group (adults),EN,0.4668177819896422,0.008630523102717936,0.909075421251529
+CBC 2012,difference,none,mean+SD,target group (adults),GB,0.13437066999027536,-0.26761103789412954,0.7561335616617968
+CBC 2012,difference,none,quantile,target group (adults),EN,0.4668956666862485,0.00041457685940718484,0.902577469269424
+CBC 2012,difference,none,quantile,target group (adults),GB,0.2596279382935336,-0.23634269872252817,0.7217372187436969
+CBC 2012,difference,none,CORAL,target group (adults),EN,0.4696435527479874,0.010494878437316595,0.9117376900465519
+CBC 2012,difference,none,CORAL,target group (adults),GB,0.24815911947386837,-0.22771730564545756,0.7458982910377757
+CBC 2012,difference,none,ComBat,target group (adults),EN,0.5712883586203079,0.08042178375759426,1.0078189119853065
+CBC 2012,difference,none,ComBat,target group (adults),GB,0.3683938199156884,-0.14712603986458922,0.8565413297282184
+CBC 2012,difference,none,shift,reference group (adolescents),EN,0.5321981182210811,-0.012453053011674249,1.0759053359462947
+CBC 2012,difference,none,shift,reference group (adolescents),GB,0.1116359717738078,-0.37060746290197116,0.8127509949945185
+CBC 2012,difference,none,mean+SD,reference group (adolescents),EN,0.5616682388528669,-0.011721255304863452,1.170863256850631
+CBC 2012,difference,none,mean+SD,reference group (adolescents),GB,0.37727558061759225,-0.22998855621559605,1.1516160204605956
+CBC 2012,difference,none,quantile,reference group (adolescents),EN,0.5429110504377139,-0.004687963507655048,1.1592113586763493
+CBC 2012,difference,none,quantile,reference group (adolescents),GB,0.28008372557147254,-0.3111566346211875,1.0486403689612298
+CBC 2012,difference,none,CORAL,reference group (adolescents),EN,0.7023176865980869,0.08397216557999872,1.324699133422879
+CBC 2012,difference,none,CORAL,reference group (adolescents),GB,0.6627872332563882,-0.1408825826596212,1.5048730634306033
+CBC 2012,difference,none,ComBat,reference group (adolescents),EN,0.7226600061393493,0.16330028989735204,1.2645455375307149
+CBC 2012,difference,none,ComBat,reference group (adolescents),GB,0.4461544174717744,-0.1950033650476584,1.1864858001180332
+boundary,DE,none,chemistry only,as measured,EN,-0.19941390168674444,-0.6170467144773939,0.16485034054739478
+boundary,DE,none,chemistry only,"shift, adolescents",EN,0.29461350889136906,-0.09750938572372596,0.6974012006995768
+boundary,DE,none,chemistry only,as measured,GB,-0.3652502866969556,-0.7414834153094289,0.11741199470120926
+boundary,DE,none,chemistry only,"shift, adolescents",GB,0.4331627781629521,-0.08727838323921464,0.9032348448353805
+boundary,EF,none,chemistry only,as measured,EN,-0.3125053869564325,-0.6166446759029723,-0.01322459370515023
+boundary,EF,none,chemistry only,"shift, adolescents",EN,-0.1117036607598818,-0.4952206710720383,0.2822488859351597
+boundary,EF,none,chemistry only,as measured,GB,-0.20767513598762122,-0.5635307953327776,0.1319346426939913
+boundary,EF,none,chemistry only,"shift, adolescents",GB,0.5107133203466176,-0.2208568945211212,0.7649649988155124
+boundary,FG,none,chemistry only,as measured,EN,-0.5619853512245612,-0.9419943246801007,-0.15696440628138045
+boundary,FG,none,chemistry only,"shift, adolescents",EN,-0.14051567526769815,-0.5443439496721965,0.27064121452666984
+boundary,FG,none,chemistry only,as measured,GB,-0.05452764873012228,-0.641324328136071,0.3696077469550385
+boundary,FG,none,chemistry only,"shift, adolescents",GB,0.5141623477764199,-0.1369657844239752,0.9303011190430535
+boundary,GH,none,chemistry only,as measured,EN,0.46688477966764985,0.009528534539015998,0.908597799654877
+boundary,GH,none,chemistry only,"shift, adolescents",EN,0.21537282306835714,-0.308261737884348,0.7376946960772476
+boundary,GH,none,chemistry only,as measured,GB,0.1436540457269757,-0.298342080436168,0.7897923376891338
+boundary,GH,none,chemistry only,"shift, adolescents",GB,0.3125820570438549,0.01151372532102998,1.0946744348008084
+boundary,HI,none,chemistry only,as measured,EN,-0.22510513787416198,-0.6479383351422345,0.19702396731563734
+boundary,HI,none,chemistry only,"shift, adolescents",EN,-0.5185462044508948,-1.1039653579829793,0.03850211025770945
+boundary,HI,none,chemistry only,as measured,GB,-0.6716337236336685,-1.103538677486656,-0.1341390184742963
+boundary,HI,none,chemistry only,"shift, adolescents",GB,-0.4003059303145662,-0.8455642490731045,0.18185983986663196
+boundary,IJ,none,chemistry only,as measured,EN,5.2944816415174865,4.788835853767286,5.744390278847441
+boundary,IJ,none,chemistry only,"shift, adolescents",EN,-0.04408327408469237,-0.6324223601445549,0.48962362273025584
+boundary,IJ,none,chemistry only,as measured,GB,3.4597003288772044,3.0347352816600126,3.8993336994201795
+boundary,IJ,none,chemistry only,"shift, adolescents",GB,0.5966098018004473,0.15710480577165103,1.0832663998201622
+dose,kept,0.5 y,benchmark,-,EN,0.5005515599057321,0.5005515599057313,0.5005515599057324
+dose,kept,0.5 y,benchmark,-,GB,0.34014723649181633,0.31882714589437205,0.3644258753385602
+dose,kept,1 y,benchmark,-,EN,1.001103119811463,1.0011031198114624,1.0011031198114635
+dose,kept,1 y,benchmark,-,GB,0.7464342906420853,0.7137257073532532,0.7924640401644882
+dose,kept,2 y,benchmark,-,EN,2.0022062396229203,2.002206239622919,2.0022062396229208
+dose,kept,2 y,benchmark,-,GB,1.199071497298668,1.15361620400589,1.2578657302163356
+dose,kept,3 y,benchmark,-,EN,3.0033093594343843,3.0033093594343825,3.003309359434385
+dose,kept,3 y,benchmark,-,GB,1.7060903746244165,1.6455322410275872,1.7822459181504333
+dose,kept,0.5 y,as measured,-,EN,0.5005515599057304,0.5005515599057284,0.5005515599057357
+dose,kept,0.5 y,as measured,-,GB,0.5167626379057353,0.48298638562551677,0.5547203377456839
+dose,kept,1 y,as measured,-,EN,1.0011031198114608,1.0011031198114582,1.0011031198114662
+dose,kept,1 y,as measured,-,GB,1.0687093072880742,1.0130680544355495,1.127671387517074
+dose,kept,2 y,as measured,-,EN,2.002206239622919,2.0022062396229163,2.002206239622925
+dose,kept,2 y,as measured,-,GB,1.6833746760417156,1.6099643318277936,1.764901127150344
+dose,kept,3 y,as measured,-,EN,3.0033093594343834,3.003309359434379,3.0033093594343887
+dose,kept,3 y,as measured,-,GB,2.3250008899815526,2.2521671396987637,2.4150974764422877
+dose,kept,0.5 y,shift,reference group (adolescents),EN,0.5005515599057331,0.5005515599057304,0.500551559905734
+dose,kept,0.5 y,shift,reference group (adolescents),GB,0.402462752206425,0.0,0.4238027398120073
+dose,kept,1 y,shift,reference group (adolescents),EN,1.0011031198114628,1.001103119811459,1.0011031198114635
+dose,kept,1 y,shift,reference group (adolescents),GB,0.402462752206425,0.3736425469117883,0.8436972719042606
+dose,kept,2 y,shift,reference group (adolescents),EN,2.0022062396229208,2.0022062396229185,2.0022062396229217
+dose,kept,2 y,shift,reference group (adolescents),GB,0.8383658750906946,0.7953982348327733,1.3925606712614873
+dose,kept,3 y,shift,reference group (adolescents),EN,3.003309359434385,3.003309359434381,3.003309359434386
+dose,kept,3 y,shift,reference group (adolescents),GB,1.8943401511637887,1.3248891543982955,1.9846544456957926
+dose,kept,0.5 y,equations + shift,reference group (adolescents),EN,0.5225758285415848,0.5225758285415844,0.5225758285415855
+dose,kept,0.5 y,equations + shift,reference group (adolescents),GB,0.16983555430932284,0.15345159953729243,0.18304012763578595
+dose,kept,1 y,equations + shift,reference group (adolescents),EN,1.0451516570831663,1.045151657083166,1.0451516570831674
+dose,kept,1 y,equations + shift,reference group (adolescents),GB,0.5905508523332088,0.5521787566490192,0.621855665595597
+dose,kept,2 y,equations + shift,reference group (adolescents),EN,2.0903033141663294,2.0903033141663285,2.0903033141663308
+dose,kept,2 y,equations + shift,reference group (adolescents),GB,1.089722563718972,1.0242216136068103,1.1508196009688239
+dose,kept,3 y,equations + shift,reference group (adolescents),EN,3.1354549712494966,3.1354549712494943,3.135454971249498
+dose,kept,3 y,equations + shift,reference group (adolescents),GB,1.8666790566086533,1.7418692057501308,1.9811939672521401
+dose,kept,"0.5 y, spread",benchmark,-,EN,0.5005515599057315,0.5005515599057313,0.5005515599057323
+dose,kept,"0.5 y, spread",benchmark,-,GB,0.21762235939063856,0.19934075189599784,0.23080454471898051
+dose,kept,"1 y, spread",benchmark,-,EN,1.0011031198114628,1.0011031198114626,1.0011031198114635
+dose,kept,"1 y, spread",benchmark,-,GB,0.4639857185400089,0.4429784227303298,0.4993142892194196
+dose,kept,"2 y, spread",benchmark,-,EN,2.00220623962292,2.0022062396229194,2.0022062396229208
+dose,kept,"2 y, spread",benchmark,-,GB,1.0035410691107103,0.9643260604740975,1.0587155783508366
+dose,kept,"3 y, spread",benchmark,-,EN,3.003309359434384,3.0033093594343825,3.003309359434385
+dose,kept,"3 y, spread",benchmark,-,GB,1.6363249802694497,1.57428066590774,1.7030521154541298
+dose,kept,"0.5 y, spread",as measured,-,EN,0.5005515599057313,0.5005515599057286,0.5005515599057346
+dose,kept,"0.5 y, spread",as measured,-,GB,0.30495082784213423,0.29695119143586235,0.34163602492137685
+dose,kept,"1 y, spread",as measured,-,EN,1.0011031198114617,1.0011031198114584,1.0011031198114644
+dose,kept,"1 y, spread",as measured,-,GB,0.6643683527513673,0.6271506891297737,0.7023854500581078
+dose,kept,"2 y, spread",as measured,-,EN,2.002206239622918,2.002206239622917,2.0022062396229234
+dose,kept,"2 y, spread",as measured,-,GB,1.3981579101265709,1.3272919509179761,1.470914258079896
+dose,kept,"3 y, spread",as measured,-,EN,3.0033093594343834,3.00330935943438,3.003309359434386
+dose,kept,"3 y, spread",as measured,-,GB,2.1726687955139923,2.1096790416756956,2.268518991618955
+dose,kept,"0.5 y, spread",shift,reference group (adolescents),EN,0.5005515599057317,0.5005515599057311,0.5005515599057326
+dose,kept,"0.5 y, spread",shift,reference group (adolescents),GB,0.24868643517886824,0.20540514008787358,0.26614767474091056
+dose,kept,"1 y, spread",shift,reference group (adolescents),EN,1.0011031198114622,1.001103119811461,1.0011031198114626
+dose,kept,"1 y, spread",shift,reference group (adolescents),GB,0.48777514690700485,0.44967387579371804,0.5323610745213908
+dose,kept,"2 y, spread",shift,reference group (adolescents),EN,2.00220623962292,2.0022062396229194,2.0022062396229208
+dose,kept,"2 y, spread",shift,reference group (adolescents),GB,1.061873443726455,0.974451265406357,1.1320916657942925
+dose,kept,"3 y, spread",shift,reference group (adolescents),EN,3.0033093594343834,3.0033093594343825,3.0033093594343843
+dose,kept,"3 y, spread",shift,reference group (adolescents),GB,1.7186038599048388,1.6015804811473329,1.8067044615858119
+dose,kept,"0.5 y, spread",equations + shift,reference group (adolescents),EN,0.5225758285415839,0.5225758285415837,0.5225758285415845
+dose,kept,"0.5 y, spread",equations + shift,reference group (adolescents),GB,0.2584674631033792,0.2410203309551644,0.2894665140686962
+dose,kept,"1 y, spread",equations + shift,reference group (adolescents),EN,1.0451516570831663,1.0451516570831656,1.0451516570831667
+dose,kept,"1 y, spread",equations + shift,reference group (adolescents),GB,0.5343218364776945,0.49037393408404295,0.5729162123157675
+dose,kept,"2 y, spread",equations + shift,reference group (adolescents),EN,2.090303314166329,2.090303314166328,2.0903033141663294
+dose,kept,"2 y, spread",equations + shift,reference group (adolescents),GB,1.166394788474797,1.0934702111644334,1.2572455682996886
+dose,kept,"3 y, spread",equations + shift,reference group (adolescents),EN,3.1354549712494966,3.1354549712494952,3.1354549712494975
+dose,kept,"3 y, spread",equations + shift,reference group (adolescents),GB,1.8927016122121714,1.7766154332006983,1.9861146620525043
